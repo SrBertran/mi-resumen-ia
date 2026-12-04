@@ -1,78 +1,156 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T06:50:38.852007Z",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:38:36.269874Z",
   "title": "Resumen diario de IA",
   "top": [
     {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "source": "The Verge",
+      "published_at": "2026-12-04T00:06:25Z",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion e…",
+      "why_it_matters": "",
+      "tags": [
+        "ia"
+      ],
+      "category": "general",
+      "id": "theverge-2026-12-04-tesla-shareholders-lavish-praise-on-elon-musk-and"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
       "source": "Hugging Face",
-      "published_at": "2026-12-03T05:01:31Z",
+      "published_at": "2026-12-04T00:00:00Z",
       "summary": "Qué pasó: (resumen pendiente)",
       "why_it_matters": "",
       "tags": [
         "herramientas"
       ],
       "category": "herramientas",
-      "id": "huggingface-2026-12-03-visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms"
+      "id": "huggingface-2026-12-04-welcome-qwen-4-cutting-edge-intelligence-on-device"
     },
     {
-      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
       "source": "The Verge",
-      "published_at": "2026-12-03T02:27:25Z",
-      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more …",
+      "published_at": "2026-12-03T23:15:00Z",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiate…",
+      "why_it_matters": "",
+      "tags": [
+        "regulación"
+      ],
+      "category": "regulación",
+      "id": "theverge-2026-12-03-silicon-valley-is-this-your-king"
+    },
+    {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge",
+      "published_at": "2026-12-03T22:59:14Z",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standa…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-03-nvidia-s-head-lawyer-just-made-jensen-huang"
+      "id": "theverge-2026-12-03-rumors-of-the-encryption-ai-apocalypse-keep-coming"
     },
     {
-      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
       "source": "The Verge",
-      "published_at": "2026-12-02T23:27:44Z",
-      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says include…",
+      "published_at": "2026-12-03T21:47:18Z",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affa…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-02-gamestop-is-auctioning-off-the-game-informer-vault"
-    },
-    {
-      "title": "The iPhone Duo might have more hinge issues",
-      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-      "source": "The Verge",
-      "published_at": "2026-12-02T23:04:30Z",
-      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact App…",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-02-the-iphone-duo-might-have-more-hinge-issues"
-    },
-    {
-      "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
-      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-      "source": "The Verge",
-      "published_at": "2026-12-02T22:02:39Z",
-      "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Mee…",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-02-google-meet-8217-s-new-8216-capturing-8217"
+      "id": "theverge-2026-12-03-9-big-moments-from-jensen-huang-s-hearing"
     }
   ],
   "sections": [
     {
       "name": "Lanzamientos",
       "items": [
+        {
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "source": "Google AI",
+          "published_at": "2026-12-03T18:00:00Z",
+          "summary": "Mid-conversation instruction and tool changes preview",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "googleai-2026-12-03-introducing-mid-conversation-instructions-in-the-gemini-api"
+        },
+        {
+          "title": "The latest AI news we announced in November 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "source": "Google AI",
+          "published_at": "2026-12-03T17:00:00Z",
+          "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "googleai-2026-12-03-the-latest-ai-news-we-announced-in-november"
+        },
+        {
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T14:00:00Z",
+          "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-03-intuit-and-openai-build-nightfalcon-to-secure-complex"
+        },
+        {
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "source": "Google AI",
+          "published_at": "2026-12-03T14:00:00Z",
+          "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window wit…",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "googleai-2026-12-03-3-gemini-holiday-trends----and-prompts-to"
+        },
+        {
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T12:00:00Z",
+          "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-03-how-we-measure-alignment"
+        },
+        {
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-03-pillsbury-is-rethinking-access-to-its-collective-legal"
+        },
         {
           "title": "The demand for frontier intelligence",
           "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -305,17 +383,17 @@
       "name": "Investigación",
       "items": [
         {
-          "title": "Want to do your own peptide research? There’s a data problem",
-          "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
-          "source": "The Verge",
-          "published_at": "2026-12-02T18:00:00Z",
-          "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show…",
+          "title": "AI Safety Has a Lot to Learn From Aviation",
+          "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+          "source": "IEEE Spectrum",
+          "published_at": "2026-12-03T16:00:02Z",
+          "summary": "In a post on X (formerly Twitter) on 1 October, AI pioneer Andrej Karpathy listed “thoughts, tips and tricks” for “trying to understand the outputs of language models.” Among the tricks, Karpathy said he told large langu…",
           "why_it_matters": "",
           "tags": [
             "investigación"
           ],
           "category": "investigación",
-          "id": "theverge-2026-12-02-want-to-do-your-own-peptide-research-there"
+          "id": "ieee-2026-12-03-ai-safety-has-a-lot-to-learn-from"
         },
         {
           "title": "The Proof That Shook Mathematics",
@@ -329,19 +407,6 @@
           ],
           "category": "investigación",
           "id": "ieee-2026-12-02-the-proof-that-shook-mathematics"
-        },
-        {
-          "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
-          "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
-          "source": "IEEE Spectrum",
-          "published_at": "2026-12-01T16:30:02Z",
-          "summary": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving . Amazon Web Services (AWS) is now unveiling a tool that tur…",
-          "why_it_matters": "",
-          "tags": [
-            "investigación"
-          ],
-          "category": "investigación",
-          "id": "ieee-2026-12-01-aws-bets-formal-logic-can-keep-ai-agents"
         }
       ]
     },
@@ -349,17 +414,30 @@
       "name": "Herramientas",
       "items": [
         {
-          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
           "source": "Hugging Face",
-          "published_at": "2026-12-02T15:59:23Z",
+          "published_at": "2026-12-03T15:55:32Z",
           "summary": "Qué pasó: (resumen pendiente)",
           "why_it_matters": "",
           "tags": [
             "herramientas"
           ],
           "category": "herramientas",
-          "id": "huggingface-2026-12-02-introducing-molmoweb-2-advancing-open-visual-web-agents"
+          "id": "huggingface-2026-12-03-molmo-3-bringing-3d-understanding-and-grounding-to"
+        },
+        {
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "source": "Hugging Face",
+          "published_at": "2026-12-03T05:01:31Z",
+          "summary": "Qué pasó: (resumen pendiente)",
+          "why_it_matters": "",
+          "tags": [
+            "herramientas"
+          ],
+          "category": "herramientas",
+          "id": "huggingface-2026-12-03-visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms"
         },
         {
           "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -373,32 +451,6 @@
           ],
           "category": "herramientas",
           "id": "huggingface-2026-12-02-eva-bench-goes-multilingual-what-english-scores-don-t"
-        },
-        {
-          "title": "Voice Code Bench joins the Open ASR Leaderboard",
-          "url": "https://huggingface.co/blog/voice-code-bench",
-          "source": "Hugging Face",
-          "published_at": "2026-12-02T00:00:00Z",
-          "summary": "Qué pasó: (resumen pendiente)",
-          "why_it_matters": "",
-          "tags": [
-            "herramientas"
-          ],
-          "category": "herramientas",
-          "id": "huggingface-2026-12-02-voice-code-bench-joins-the-open-asr-leaderboard"
-        },
-        {
-          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-          "source": "Hugging Face",
-          "published_at": "2026-12-01T15:50:26Z",
-          "summary": "Qué pasó: (resumen pendiente)",
-          "why_it_matters": "",
-          "tags": [
-            "herramientas"
-          ],
-          "category": "herramientas",
-          "id": "huggingface-2026-12-01-harness-engineering-through-configuration-what-vakra-taught-cuga"
         }
       ]
     },
@@ -406,82 +458,160 @@
       "name": "General",
       "items": [
         {
-          "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
-          "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+          "title": "Congress to Jensen: Seriously?",
+          "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
           "source": "The Verge",
-          "published_at": "2026-12-02T21:00:00Z",
-          "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks…",
+          "published_at": "2026-12-03T21:36:56Z",
+          "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable compani…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-02-cricut-s-joy-2-is-60-off-and"
+          "id": "theverge-2026-12-03-congress-to-jensen-seriously"
         },
         {
-          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+          "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
           "source": "The Verge",
-          "published_at": "2026-12-02T19:01:43Z",
-          "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive vi…",
+          "published_at": "2026-12-03T21:33:10Z",
+          "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. …",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-02-google-says-its-new-gemini-4-voice-model"
+          "id": "theverge-2026-12-03-twitch-s-new-ceo-says-gaming-prepared-him"
         },
         {
-          "title": "Xbox is cracking down on achievement stacking",
-          "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+          "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+          "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
           "source": "The Verge",
-          "published_at": "2026-12-02T19:00:00Z",
-          "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"A…",
+          "published_at": "2026-12-03T21:28:07Z",
+          "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down fro…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-02-xbox-is-cracking-down-on-achievement-stacking"
+          "id": "theverge-2026-12-03-google-s-easy-to-use-mesh-router-is-on-sale"
         },
         {
-          "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
-          "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+          "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
           "source": "The Verge",
-          "published_at": "2026-12-02T18:52:33Z",
-          "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, …",
+          "published_at": "2026-12-03T20:22:46Z",
+          "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint ma…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-02-this-big-and-bold-bose-bluetooth-speaker-is"
+          "id": "theverge-2026-12-03-openai-slapped-with-a-human-rights-complaint-over"
         },
         {
-          "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
-          "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+          "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+          "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
           "source": "The Verge",
-          "published_at": "2026-12-02T18:23:07Z",
-          "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics inv…",
+          "published_at": "2026-12-03T20:13:23Z",
+          "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the pr…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-02-jensen-huang-8217-s-11-hour-crash-course-on"
+          "id": "theverge-2026-12-03-sony-is-offering-preorders-for-refurbished-ps5s---"
         },
         {
-          "title": "Pedir las cosas antes de dormir y encontrarlas hechas al despertar: así ha sido mi semana con un Dot de ChatGPT",
+          "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+          "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+          "source": "The Verge",
+          "published_at": "2026-12-03T18:42:42Z",
+          "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-03-amazon-and-best-buy-are-running-buy-two"
+        },
+        {
+          "title": "He probado Dictator, el nuevo agente IA de Telegram: resume tus grupos, ordena tus chats y escribe lo que le dictas",
+          "url": "https://www.xataka.com/robotica-e-ia/he-probado-dictator-nuevo-agente-ia-telegram-resume-tus-grupos-ordena-tus-chats-escribe-que-le-dictas",
+          "source": "Xataka",
+          "published_at": "2026-12-03T15:02:23Z",
+          "summary": "Ayer Pavel Durov salió a un escenario en Dubái a lo Chuck Norris y dispuesto a presentar una novedad para Telegram con la que cambiar por completo el uso de la mensajería instantánea: Dictator. Es una aplicación de IA, d…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-03-he-probado-dictator-el-nuevo-agente-ia-de"
+        },
+        {
+          "title": "Pedirle a la IA que edite fotos y texto ya está muy visto, yo quería editar vídeo a golpe de prompt: mi ChatGPT ahora se conecta con CapCut",
+          "url": "https://www.xataka.com/robotica-e-ia/mi-chatgpt-ahora-edita-videos-capcut-problema-edita-solo-cuando-quiere",
+          "source": "Xataka",
+          "published_at": "2026-12-03T11:00:00Z",
+          "summary": "Grabar un vídeo solo es el primer paso, como escribir un borrador con lo que te va dictando la musa: el verdadero trabajo es editarlo todo hasta armar algo que valga la pena consumir. El contenido multimedia me cuesta ba…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-03-pedirle-a-la-ia-que-edite-fotos-y"
+        },
+        {
+          "title": "“Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare pide acelerar el cifrado tras los avisos de la NSA sobre la IA",
+          "url": "https://www.xataka.com/seguridad/hay-cosas-peores-que-romper-rsa-2048-que-ceo-cloudflare-pide-acelerar-cifrado-avisos-nsa-ia",
+          "source": "Xataka",
+          "published_at": "2026-12-03T10:49:28Z",
+          "summary": "Matthew Prince, CEO de Cloudflare, ha pedido urgencia a la industria tecnológica para avanzar más rápido en el cifrado. Sin haber podido dar todos los detalles ni aportar pruebas públicas, sus publicaciones en X han desa…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-03-hay-cosas-peores-que-romper-rsa-2048-por-que"
+        },
+        {
+          "title": "Casi todo Internet ya cifra para la era cuántica. Si lo que se ha roto son las firmas, eso no nos protege",
+          "url": "https://www.xataka.com/seguridad/casi-todo-internet-cifra-para-era-cuantica-que-se-ha-roto-firmas-eso-no-nos-protege",
+          "source": "Xataka",
+          "published_at": "2026-12-03T10:39:00Z",
+          "summary": "La NSA ha pedido una transición \"inmediata\" a la criptografía postcuántica después de que varias empresas de IA le hayan comunicado descubrimientos que afectan a algunos sistemas criptográficos actuales. No ha dicho quié…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-03-casi-todo-internet-ya-cifra-para-la-era"
+        },
+        {
+          "title": "Qué es la criptografía post-cuántica y por qué la IA está acelerando el cambio hacia ella",
+          "url": "https://www.xataka.com/empresas-y-economia/que-criptografia-post-cuantica-que-ia-esta-acelerando-cambio-ella",
+          "source": "Xataka",
+          "published_at": "2026-12-03T10:24:00Z",
+          "summary": "Durante casi medio siglo, la privacidad en internet se ha apoyado en una idea brillante: usar problemas matemáticos muy fáciles de calcular en un sentido, pero prácticamente imposibles de deshacer en sentido contrario. D…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-03-que-es-la-criptografia-post-cuantica-y-por-que"
+        },
+        {
+          "title": "Cancelar suscripciones, hacer cola para un concierto o dar de baja el coche: el Dot de mi ChatGPT puede con cualquier recado",
           "url": "https://www.xataka.com/robotica-e-ia/pedir-cosas-antes-dormir-encontrarlas-hechas-al-despertar-asi-ha-sido-mi-semana-dot-chatgpt",
           "source": "Xataka",
-          "published_at": "2026-12-02T16:00:28Z",
+          "published_at": "2026-12-02T16:00:00Z",
           "summary": "Siempre es un buen momento para probar un agente de IA más . Si mi ordenador no explota antes, y mientras mis tokens aguanten, yo seguiré poniendo a prueba todo lo que va saliendo en cuestión de asistentes avanzados de I…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "xataka-2026-12-02-pedir-las-cosas-antes-de-dormir-y-encontrarlas"
+          "id": "xataka-2026-12-02-cancelar-suscripciones-hacer-cola-para-un-concierto-o"
         },
         {
           "title": "Los Dots de ChatGPT por fin llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente",
@@ -521,71 +651,6 @@
           ],
           "category": "general",
           "id": "xataka-2026-12-02-taiwan-vota-a-favor-de-recuperar-la-energia"
-        },
-        {
-          "title": "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya",
-          "url": "https://www.xataka.com/opinion/anthropic-no-quiere-que-frenemos-ia-quiere-que-le-tengamos-miedo-a-suya",
-          "source": "Xataka",
-          "published_at": "2026-12-02T11:30:22Z",
-          "summary": "Reconozco que siempre que Dario Amodei habla sobre ralentizar la IA frontera, me sale esa media sonrisa del meme de Vegeta . No me lo creo del todo porque, mientras pide echar el freno, Anthropic sigue lanzando modelos a…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-02-anthropic-no-quiere-que-frenemos-la-ia-quiere"
-        },
-        {
-          "title": "Amazon no ha conseguido el mejor modelo de IA del mundo. Con Ergo ha hecho otra cosa: liberar uno muy rápido y muy barato",
-          "url": "https://www.xataka.com/robotica-e-ia/amazon-no-ha-conseguido-mejor-modelo-ia-mundo-ergo-ha-hecho-otra-cosa-liberar-uno-muy-rapido-muy-barato",
-          "source": "Xataka",
-          "published_at": "2026-12-02T09:35:57Z",
-          "summary": "La mayor parte de los laboratorios de IA suele liberar algún modelo de pesos abiertos con el que complementar su catálogo de modelos comerciales. Los chinos son más generosos en el lado de los pesos abiertos , mientras q…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-02-amazon-no-ha-conseguido-el-mejor-modelo-de"
-        },
-        {
-          "title": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
-          "url": "https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
-          "source": "Xataka",
-          "published_at": "2026-12-01T22:13:45Z",
-          "summary": "Los robots que hace unos años nos sorprendían en las demostraciones tecnológicas han encontrado aplicaciones fuera de los laboratorios. Hoy tenemos máquinas capaces de recorrer instalaciones industriales, llegar a lugare…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-01-china-ha-decidido-restringir-las-exportaciones-de-algunos"
-        },
-        {
-          "title": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
-          "url": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
-          "source": "Xataka",
-          "published_at": "2026-12-01T21:32:20Z",
-          "summary": "Cuando hablamos de la carrera por la inteligencia artificial, buena parte de nuestra atención se centra en las empresas que desarrollan los modelos y en los servicios que llegan a nuestros dispositivos. Sin embargo, hace…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-01-la-ia-ha-dado-un-vuelco-a-las"
-        },
-        {
-          "title": "Character AI está en quiebra y se le ha ocurrido la genial idea de subastar las conversaciones privadas de más de 21 millones de usuarios",
-          "url": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
-          "source": "Xataka",
-          "published_at": "2026-12-01T16:28:16Z",
-          "summary": "Character.ai, una plataforma que ofrece conversaciones con chatbots personalizados con IA, inició en octubre el proceso para entrar en bancarrota. Sin embargo, la compañía también está sacando su plataforma a subasta, lo…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-01-character-ai-esta-en-quiebra-y-se-le"
         }
       ]
     }
@@ -622,6 +687,45 @@
       "id": "openai",
       "name": "OpenAI",
       "items": [
+        {
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T14:00:00Z",
+          "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-03-intuit-and-openai-build-nightfalcon-to-secure-complex"
+        },
+        {
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T12:00:00Z",
+          "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-03-how-we-measure-alignment"
+        },
+        {
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-03-pillsbury-is-rethinking-access-to-its-collective-legal"
+        },
         {
           "title": "The demand for frontier intelligence",
           "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -790,6 +894,45 @@
       "id": "googleai",
       "name": "Google AI",
       "items": [
+        {
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "source": "Google AI",
+          "published_at": "2026-12-03T18:00:00Z",
+          "summary": "Mid-conversation instruction and tool changes preview",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "googleai-2026-12-03-introducing-mid-conversation-instructions-in-the-gemini-api"
+        },
+        {
+          "title": "The latest AI news we announced in November 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "source": "Google AI",
+          "published_at": "2026-12-03T17:00:00Z",
+          "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "googleai-2026-12-03-the-latest-ai-news-we-announced-in-november"
+        },
+        {
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "source": "Google AI",
+          "published_at": "2026-12-03T14:00:00Z",
+          "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window wit…",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "googleai-2026-12-03-3-gemini-holiday-trends----and-prompts-to"
+        },
         {
           "title": "How agents are reshaping software engineering",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
