@@ -1,72 +1,72 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T06:36:41.515501Z",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T06:49:14.245096Z",
   "title": "Resumen diario de IA",
   "top": [
     {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
       "source": "The Verge",
-      "published_at": "2026-12-05T22:46:47Z",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have…",
+      "published_at": "2026-12-07T01:05:21Z",
+      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times n…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-05-brooklyn-art-space-faces-backlash-after-hosting-palantir"
+      "id": "theverge-2026-12-07-trump-reportedly-used-tiktok-settlement-to-fund-dc"
     },
     {
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "source": "The Verge",
-      "published_at": "2026-12-05T20:55:57Z",
-      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac…",
+      "title": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
+      "url": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
+      "source": "Xataka",
+      "published_at": "2026-12-06T20:00:23Z",
+      "summary": "Durante los últimos años hemos visto a robots humanoides caminar por instalaciones industriales, manipular piezas y trasladar cajas de un lugar a otro. Buena parte de las expectativas que rodean a esta tecnología tiene q…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-05-yo-one-of-the-most-pointless-apps-ever"
+      "id": "xataka-2026-12-06-imaginabamos-a-los-robots-humanoides-trabajando-en-fabricas"
     },
     {
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "source": "The Verge",
-      "published_at": "2026-12-05T20:33:04Z",
-      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had…",
+      "published_at": "2026-12-06T19:11:59Z",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-05-fortnite-launches-its-next-era-with-a-new"
+      "id": "theverge-2026-12-06-apple-could-build-an-app-store-for-ai"
     },
     {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "title": "The uncredited father of the CD has died",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
       "source": "The Verge",
-      "published_at": "2026-12-05T19:49:32Z",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph…",
+      "published_at": "2026-12-06T18:25:27Z",
+      "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-05-openai-and-anthropic-found-weaknesses-in-internet-cryptography"
+      "id": "theverge-2026-12-06-the-uncredited-father-of-the-cd-has-died"
     },
     {
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
       "source": "The Verge",
-      "published_at": "2026-12-05T16:00:00Z",
-      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love a…",
+      "published_at": "2026-12-06T16:21:15Z",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-05-telepathic-instruments-co-founder-charl-laubscher-feels-gross-about"
+      "id": "theverge-2026-12-06-youtube-is-demonetizing-ai-music"
     }
   ],
   "sections": [
@@ -384,68 +384,6 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-11-30-netomi-unlocks-the-agentic-web-for-the-enterprise"
-        },
-        {
-          "title": "People must remain in control of the future",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-          "source": "OpenAI",
-          "published_at": "2026-11-30T00:00:00Z",
-          "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-11-30-people-must-remain-in-control-of-the-future"
-        },
-        {
-          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-          "source": "OpenAI",
-          "published_at": "2026-11-30T00:00:00Z",
-          "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-11-30-smart-biz-it-builds-a-cyber-coach-for"
-        }
-      ]
-    },
-    {
-      "name": "Investigación",
-      "items": [
-        {
-          "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "IEEE Spectrum",
-          "published_at": "2026-12-04T14:00:01Z",
-          "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation…",
-          "why_it_matters": "",
-          "tags": [
-            "investigación"
-          ],
-          "category": "investigación",
-          "id": "ieee-2026-12-04-anthropic-s-claude-still-falls-for-old-jailbreak"
-        }
-      ]
-    },
-    {
-      "name": "Herramientas",
-      "items": [
-        {
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "source": "Hugging Face",
-          "published_at": "2026-12-04T15:30:06Z",
-          "summary": "Qué pasó: (resumen pendiente)",
-          "why_it_matters": "",
-          "tags": [
-            "herramientas"
-          ],
-          "category": "herramientas",
-          "id": "huggingface-2026-12-04-ash-a-leading-physical-ai-model-built-for"
         }
       ]
     },
@@ -453,56 +391,121 @@
       "name": "General",
       "items": [
         {
-          "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-          "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-          "source": "The Verge",
-          "published_at": "2026-12-05T15:58:00Z",
-          "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as…",
+          "title": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
+          "url": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
+          "source": "Xataka",
+          "published_at": "2026-12-06T14:30:25Z",
+          "summary": "¿Qué tienen en común OpenAI y Anthropic? Pues ambas son dos de las empresas de IA más grandes y avanzadas del mundo, las dos son estadounidenses y sus respectivos CEOs han dicho (y repetido) que están frenando deliberada…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-05-hallmark-s-playstation-ornament-is-a-great-console"
+          "id": "xataka-2026-12-06-anthropic-y-openai-dicen-haber-levantado-el-pie"
         },
         {
-          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+          "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
           "source": "The Verge",
-          "published_at": "2026-12-05T15:00:00Z",
-          "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an…",
+          "published_at": "2026-12-06T14:00:00Z",
+          "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still …",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-05-how-to-train-your-robot-with-odyssey-ceo"
+          "id": "theverge-2026-12-06-framework-s-laptop-12-is-still-flawed-but"
         },
         {
-          "title": "Solitaire is having a moment",
-          "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+          "title": "There are too many yearly app recaps",
+          "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
           "source": "The Verge",
-          "published_at": "2026-12-05T13:00:00Z",
-          "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it…",
+          "published_at": "2026-12-06T13:00:00Z",
+          "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepb…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-05-solitaire-is-having-a-moment"
+          "id": "theverge-2026-12-06-there-are-too-many-yearly-app-recaps"
         },
         {
-          "title": "A great new app for saving almost anything",
-          "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-          "source": "The Verge",
-          "published_at": "2026-12-05T13:00:00Z",
-          "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.…",
+          "title": "Otro año igual: me ha tocado organizar el amigo invisible. Aunque este año tengo ayuda: mi agente de IA",
+          "url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+          "source": "Xataka",
+          "published_at": "2026-12-06T13:00:00Z",
+          "summary": "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro. Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico, organiz…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-05-a-great-new-app-for-saving-almost-anything"
+          "id": "xataka-2026-12-06-otro-ano-igual-me-ha-tocado-organizar-el"
+        },
+        {
+          "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
+          "url": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+          "source": "Xataka",
+          "published_at": "2026-12-06T08:17:00Z",
+          "summary": "Esta semana la NSA se pronunciaba instando a una migración inmediata a una criptografía poscuántica, lo que hizo que saltaran todas las alarmas: la privacidad en internet (y todos los servicios que albergan) dependen de …",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-06-openai-y-anthropic-se-ponen-cripticas-con-las"
+        },
+        {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "source": "The Verge",
+          "published_at": "2026-12-05T22:46:47Z",
+          "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-05-brooklyn-art-space-faces-backlash-after-hosting-palantir"
+        },
+        {
+          "title": "Yo, one of the most pointless apps ever, is back",
+          "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+          "source": "The Verge",
+          "published_at": "2026-12-05T20:55:57Z",
+          "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-05-yo-one-of-the-most-pointless-apps-ever"
+        },
+        {
+          "title": "Fortnite launches its ‘next era’ with a new way to play",
+          "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+          "source": "The Verge",
+          "published_at": "2026-12-05T20:33:04Z",
+          "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-05-fortnite-launches-its-next-era-with-a-new"
+        },
+        {
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "source": "The Verge",
+          "published_at": "2026-12-05T19:49:32Z",
+          "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-05-openai-and-anthropic-found-weaknesses-in-internet-cryptography"
         },
         {
           "title": "Bill Gates advierte: rehacer el software de bancos y hospitales en la era de la IA llevará \"cinco años de trabajo\"",
@@ -555,19 +558,6 @@
           ],
           "category": "general",
           "id": "xataka-2026-12-05-openai-va-camino-de-gastar-45-000-millones"
-        },
-        {
-          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-          "source": "The Verge",
-          "published_at": "2026-12-04T23:32:35Z",
-          "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do …",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-04-chamberlain-is-giving-itself-a-permanent-license-to"
         }
       ]
     }
@@ -798,32 +788,6 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-11-30-netomi-unlocks-the-agentic-web-for-the-enterprise"
-        },
-        {
-          "title": "People must remain in control of the future",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-          "source": "OpenAI",
-          "published_at": "2026-11-30T00:00:00Z",
-          "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-11-30-people-must-remain-in-control-of-the-future"
-        },
-        {
-          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-          "source": "OpenAI",
-          "published_at": "2026-11-30T00:00:00Z",
-          "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-11-30-smart-biz-it-builds-a-cyber-coach-for"
         }
       ]
     },
