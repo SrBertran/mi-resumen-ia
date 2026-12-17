@@ -1,78 +1,156 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T06:35:43.988227Z",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:36:09.603420Z",
   "title": "Resumen diario de IA",
   "top": [
     {
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "source": "The Verge",
-      "published_at": "2026-12-16T01:00:00Z",
-      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding o…",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-16-sky-blue-is-the-future-of-lg-s"
-    },
-    {
-      "title": "Gemini’s computer use is now free on Mac",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "source": "The Verge",
-      "published_at": "2026-12-15T21:45:14Z",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f…",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-15-gemini-s-computer-use-is-now-free-on"
-    },
-    {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "source": "The Verge",
-      "published_at": "2026-12-15T21:09:49Z",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summarie…",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-15-the-new-york-times-reaches-ai-licensing-deal"
-    },
-    {
-      "title": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
-      "url": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
+      "title": "La NASA y los departamentos de Justicia y de Energía de EEUU, nuevas víctimas de ciberataques asistidos con IA",
+      "url": "https://www.xataka.com/seguridad/nasa-departamentos-justicia-energia-eeuu-nuevas-victimas-ciberataques-asistidos-ia",
       "source": "Xataka",
-      "published_at": "2026-12-15T21:02:00Z",
-      "summary": "Que una tecnología tenga éxito no significa necesariamente que cualquier dispositivo construido alrededor de ella vaya a tenerlo. Lo hemos visto con el Humane AI Pin , aquel dispositivo que proyectaba información sobre l…",
+      "published_at": "2026-12-17T06:12:16Z",
+      "summary": "El edificio que ves sobre estas líneas corresponde al Departamento de Justicia de Estados Unidos, uno de los 80 organismos federales, estatales y locales víctimas de los últimos ciberataques asistidos por IA, según datos…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "xataka-2026-12-15-openai-todavia-no-ha-mostrado-su-primer-dispositivo"
+      "id": "xataka-2026-12-17-la-nasa-y-los-departamentos-de-justicia-y"
     },
     {
-      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
-      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-      "source": "The Verge",
-      "published_at": "2026-12-15T20:30:00Z",
-      "summary": "Whether you&#8217;re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to i…",
+      "title": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
+      "url": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
+      "source": "Xataka",
+      "published_at": "2026-12-16T22:39:35Z",
+      "summary": "Una de las cosas más interesantes de la investigación científica es que resolver un problema no siempre es el final del camino. Comprender por qué funciona una solución puede abrir nuevas líneas de investigación y propor…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-15-skylight-s-latest-smart-calendars-have-returned-to"
+      "id": "xataka-2026-12-16-comenzo-este-verano-cofundador-de-anthropic-dice-que"
+    },
+    {
+      "title": "Algunos modelos de IA no han llegado al público. Una demanda alerta de que eluden controles y coordinan ciberataques",
+      "url": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
+      "source": "Xataka",
+      "published_at": "2026-12-16T20:30:05Z",
+      "summary": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini , las compañías que están de…",
+      "why_it_matters": "",
+      "tags": [
+        "regulación"
+      ],
+      "category": "regulación",
+      "id": "xataka-2026-12-16-algunos-modelos-de-ia-no-han-llegado-al"
+    },
+    {
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-16T20:30:00Z",
+      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR1…",
+      "why_it_matters": "",
+      "tags": [
+        "ia"
+      ],
+      "category": "general",
+      "id": "theverge-2026-12-16-this-compact-45w-power-bank-with-two-built-in"
+    },
+    {
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "source": "The Verge",
+      "published_at": "2026-12-16T20:21:56Z",
+      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have …",
+      "why_it_matters": "",
+      "tags": [
+        "ia"
+      ],
+      "category": "general",
+      "id": "theverge-2026-12-16-apple-vision-pro-availability-has-reportedly-dried-up"
     }
   ],
   "sections": [
     {
       "name": "Lanzamientos",
       "items": [
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "source": "DeepMind",
+          "published_at": "2026-12-16T20:03:38Z",
+          "summary": "Qué pasó: (resumen pendiente)",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "deepmind-2026-12-16-pushing-the-frontier-of-natural-conversations-with-gemini"
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "source": "DeepMind",
+          "published_at": "2026-12-16T16:00:35Z",
+          "summary": "Qué pasó: (resumen pendiente)",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "deepmind-2026-12-16-advancing-frontier-cyber-defense-with-gemini-titanium"
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "source": "Google AI",
+          "published_at": "2026-12-16T16:00:00Z",
+          "summary": "Gemini Titanium logo on a metallic blue background",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "googleai-2026-12-16-advancing-frontier-cyber-defense-with-gemini-titanium"
+        },
+        {
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "source": "OpenAI",
+          "published_at": "2026-12-16T00:00:00Z",
+          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-16-how-deutsche-telekom-turns-conversation-into-connection"
+        },
+        {
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "source": "OpenAI",
+          "published_at": "2026-12-16T00:00:00Z",
+          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-16-how-brex-is-testing-daybreak-to-speed-up"
+        },
+        {
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "source": "Anthropic",
+          "published_at": "2026-12-16T00:00:00Z",
+          "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "anthropic-2026-12-16-advancing-the-model-hardware-standard-with-arm"
+        },
         {
           "title": "Lyria 4: Evolving music generation into co-production",
           "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -87,19 +165,6 @@
           "id": "deepmind-2026-12-15-lyria-4-evolving-music-generation-into-co-production"
         },
         {
-          "title": "The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "source": "OpenAI",
-          "published_at": "2026-12-15T18:00:00Z",
-          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-15-the-judgement-bubble"
-        },
-        {
           "title": "Dynamic Weird Machine Programming",
           "url": "https://openai.com/index/dynamic-weird-machine-programming",
           "source": "OpenAI",
@@ -111,6 +176,19 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-15-dynamic-weird-machine-programming"
+        },
+        {
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "OpenAI",
+          "published_at": "2026-12-15T18:00:00Z",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-15-the-judgement-bubble"
         },
         {
           "title": "A more helpful creative agent in Google Flow",
@@ -308,19 +386,6 @@
           "id": "openai-2026-12-14-ollive-ai-keeps-agents-in-check-with-the"
         },
         {
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI",
-          "published_at": "2026-12-14T00:00:00Z",
-          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-14-at-coderabbit-a-designer-turns-ideas-into-software"
-        },
-        {
           "title": "How teams across MIXI build software with Codex",
           "url": "https://openai.com/business/customer-stories/mixi-codex",
           "source": "OpenAI",
@@ -332,6 +397,19 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-14-how-teams-across-mixi-build-software-with-codex"
+        },
+        {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "source": "OpenAI",
+          "published_at": "2026-12-14T00:00:00Z",
+          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-14-at-coderabbit-a-designer-turns-ideas-into-software"
         },
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -410,71 +488,6 @@
           ],
           "category": "lanzamientos",
           "id": "googleai-2026-12-10-playground-is-expanding-to-more-countries-and-languages"
-        },
-        {
-          "title": "Search Live adds new visual responses for your voice conversations.",
-          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-          "source": "Google AI",
-          "published_at": "2026-12-10T17:00:00Z",
-          "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "googleai-2026-12-10-search-live-adds-new-visual-responses-for-your"
-        },
-        {
-          "title": "Our work with the Farm Bureau to support U.S. farmers",
-          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-          "source": "Google AI",
-          "published_at": "2026-12-10T16:00:00Z",
-          "summary": "A barn in a grass field",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "googleai-2026-12-10-our-work-with-the-farm-bureau-to-support"
-        },
-        {
-          "title": "Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "OpenAI",
-          "published_at": "2026-12-10T15:00:00Z",
-          "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-10-investing-in-san-francisco"
-        },
-        {
-          "title": "Honoring human rights defenders",
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "source": "OpenAI",
-          "published_at": "2026-12-10T14:00:00Z",
-          "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-10-honoring-human-rights-defenders"
-        },
-        {
-          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-          "source": "DeepMind",
-          "published_at": "2026-12-10T13:59:25Z",
-          "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "deepmind-2026-12-10-alphafold-kinome-mapping-the-internal-wiring-of-the"
         }
       ]
     },
@@ -482,23 +495,36 @@
       "name": "Negocio",
       "items": [
         {
-          "title": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
-          "url": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
+          "title": "Project Vellum: así planeaba Meta comprar y destruir millones de libros para entrenar su IA",
+          "url": "https://www.xataka.com/robotica-e-ia/project-vellum-asi-planeaba-meta-comprar-destruir-millones-libros-para-entrenar-su-ia",
           "source": "Xataka",
-          "published_at": "2026-12-15T12:13:45Z",
-          "summary": "El lunes 14 de diciembre, Google anunció Gemini Agent , una pestaña nueva dentro de Gemini que funciona de forma distinta al tradicional chatbot. Este nuevo agente de IA es proactivo y quiere hacer muchas más cosas por t…",
+          "published_at": "2026-12-16T07:31:55Z",
+          "summary": "Meta llegó a plantearse gastar hasta 80 millones de dólares en un millón de libros en papel en una o dos semanas para cortarles el lomo, escanear sus páginas y usar el texto para entrenar a su IA. Así lo muestran documen…",
           "why_it_matters": "",
           "tags": [
             "negocio"
           ],
           "category": "negocio",
-          "id": "xataka-2026-12-15-google-lanza-gemini-agent-para-competir-con-muse"
+          "id": "xataka-2026-12-16-project-vellum-asi-planeaba-meta-comprar-y-destruir"
         }
       ]
     },
     {
       "name": "Investigación",
       "items": [
+        {
+          "title": "The Solution to AI Slop Code May Be Formal Verification",
+          "url": "https://spectrum.ieee.org/formal-verification-code",
+          "source": "IEEE Spectrum",
+          "published_at": "2026-12-16T16:00:02Z",
+          "summary": "Step aside, vibe coding —software has entered its “ vericoding ” era. As generative AI tools produce code faster, software developers struggle to keep up with reviewing the deluge of AI-generated code . AI models are als…",
+          "why_it_matters": "",
+          "tags": [
+            "investigación"
+          ],
+          "category": "investigación",
+          "id": "ieee-2026-12-16-the-solution-to-ai-slop-code-may-be"
+        },
         {
           "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
           "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
@@ -524,38 +550,38 @@
           ],
           "category": "investigación",
           "id": "ieee-2026-12-15-how-tarsbot-is-moving-embodied-ai-from-demonstrations"
-        },
-        {
-          "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
-          "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
-          "source": "IEEE Spectrum",
-          "published_at": "2026-12-14T15:30:01Z",
-          "summary": "This article is part of our exclusive IEEE Journal Watch series in partnership with IEEE Xplore. Vincent Van Gogh’s The Starry Night has long captivated audiences around the world in large part due to the dynamic brushst…",
-          "why_it_matters": "",
-          "tags": [
-            "investigación"
-          ],
-          "category": "investigación",
-          "id": "ieee-2026-12-14-ai-agents-guide-robot-to-paint-with-more"
-        },
-        {
-          "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
-          "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
-          "source": "IEEE Spectrum",
-          "published_at": "2026-12-14T13:00:01Z",
-          "summary": "During last October’s earnings call for JPMorgan Chase, CEO Jamie Dimon said the company is taking measures to crack down on rogue AI agents accessing customer accounts. This kicked off a wave of statements and policy up…",
-          "why_it_matters": "",
-          "tags": [
-            "investigación"
-          ],
-          "category": "investigación",
-          "id": "ieee-2026-12-14-ai-agents-are-handling-people-s-money--what-if"
         }
       ]
     },
     {
       "name": "Herramientas",
       "items": [
+        {
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "source": "Hugging Face",
+          "published_at": "2026-12-16T12:20:44Z",
+          "summary": "Qué pasó: (resumen pendiente)",
+          "why_it_matters": "",
+          "tags": [
+            "herramientas"
+          ],
+          "category": "herramientas",
+          "id": "huggingface-2026-12-16-hugging-face-memo-series"
+        },
+        {
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "source": "Hugging Face",
+          "published_at": "2026-12-16T00:00:00Z",
+          "summary": "Qué pasó: (resumen pendiente)",
+          "why_it_matters": "",
+          "tags": [
+            "herramientas"
+          ],
+          "category": "herramientas",
+          "id": "huggingface-2026-12-16-tokenizers-v1-0-0-faster-correct-everywhere"
+        },
         {
           "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
           "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -594,32 +620,6 @@
           ],
           "category": "herramientas",
           "id": "huggingface-2026-12-15-building-robust-and-domain-adapted-tabular-foundation-models"
-        },
-        {
-          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-          "url": "https://huggingface.co/blog/diffusersjs",
-          "source": "Hugging Face",
-          "published_at": "2026-12-15T00:00:00Z",
-          "summary": "Qué pasó: (resumen pendiente)",
-          "why_it_matters": "",
-          "tags": [
-            "herramientas"
-          ],
-          "category": "herramientas",
-          "id": "huggingface-2026-12-15-introducing-diffusers-js-local-image-video-and-music"
-        },
-        {
-          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "url": "https://huggingface.co/blog/phonon-small",
-          "source": "Hugging Face",
-          "published_at": "2026-12-15T00:00:00Z",
-          "summary": "Qué pasó: (resumen pendiente)",
-          "why_it_matters": "",
-          "tags": [
-            "herramientas"
-          ],
-          "category": "herramientas",
-          "id": "huggingface-2026-12-15-phonon-gets-smaller-open-sourcing-three-text-to-speech-models-from"
         }
       ]
     },
@@ -627,82 +627,160 @@
       "name": "General",
       "items": [
         {
-          "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-          "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+          "title": "Alexa is coming to the Amazon Photos app",
+          "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
           "source": "The Verge",
-          "published_at": "2026-12-15T19:33:05Z",
-          "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer i…",
+          "published_at": "2026-12-16T20:06:29Z",
+          "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentiall…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-15-grand-theft-auto-vi-on-ps5-is-discounted"
+          "id": "theverge-2026-12-16-alexa-is-coming-to-the-amazon-photos-app"
         },
         {
-          "title": "Bluesky gets an edit button",
-          "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+          "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+          "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
           "source": "The Verge",
-          "published_at": "2026-12-15T19:15:36Z",
-          "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings &#62; Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can onl…",
+          "published_at": "2026-12-16T19:45:40Z",
+          "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-15-bluesky-gets-an-edit-button"
+          "id": "theverge-2026-12-16-avengers-doomsday-is-the-quintessential-marvel-disappointment"
         },
         {
-          "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-          "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+          "title": "I tested several cases for the Switch 2 and these are the best",
+          "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
           "source": "The Verge",
-          "published_at": "2026-12-15T19:04:36Z",
-          "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific…",
+          "published_at": "2026-12-16T18:31:40Z",
+          "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will acc…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-15-soundcore-s-excellent-liberty-5-pro-are-matching"
+          "id": "theverge-2026-12-16-i-tested-several-cases-for-the-switch-2"
         },
         {
-          "title": "Of course the Avengers sat down with Kai Cenat",
-          "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+          "title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
           "source": "The Verge",
-          "published_at": "2026-12-15T19:00:00Z",
-          "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the …",
+          "published_at": "2026-12-16T18:30:00Z",
+          "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-15-of-course-the-avengers-sat-down-with-kai"
+          "id": "theverge-2026-12-16-you-can-talk-to-muse-on-meta-s"
         },
         {
-          "title": "AI is getting smarter — and better at hiding what it’s up to",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
           "source": "The Verge",
-          "published_at": "2026-12-15T19:00:00Z",
-          "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024…",
+          "published_at": "2026-12-16T18:20:59Z",
+          "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris …",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-15-ai-is-getting-smarter----and-better-at"
+          "id": "theverge-2026-12-16-google-scraps-plan-to-force-schools-to-allow"
         },
         {
-          "title": "Muse AI now has a Windows app",
-          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+          "title": "Even Apple can’t make ‘health age’ a good idea",
+          "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
           "source": "The Verge",
-          "published_at": "2026-12-15T18:46:25Z",
-          "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official…",
+          "published_at": "2026-12-16T18:00:00Z",
+          "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for …",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-15-muse-ai-now-has-a-windows-app"
+          "id": "theverge-2026-12-16-even-apple-can-t-make-health-age-a"
+        },
+        {
+          "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+          "source": "The Verge",
+          "published_at": "2026-12-16T17:26:06Z",
+          "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting s…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-16-here-are-our-favorite-on-sale-gifts-that-will"
+        },
+        {
+          "title": "OpenAI thinks AI agents need to get simpler",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "source": "The Verge",
+          "published_at": "2026-12-16T16:33:19Z",
+          "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most …",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-16-openai-thinks-ai-agents-need-to-get-simpler"
+        },
+        {
+          "title": "Rompí una factura en 112 trozos y GPT-6.3 Astra ha recuperado la mayoría de sus datos a partir de siete imágenes",
+          "url": "https://www.xataka.com/robotica-e-ia/rompi-factura-112-trozos-gpt-6-3-astra-ha-recuperado-mayoria-sus-datos-a-partir-siete-imagenes",
+          "source": "Xataka",
+          "published_at": "2026-12-16T13:16:00Z",
+          "summary": "No me considero una persona paranoica, aunque sí que tengo ciertas prácticas que procuro aplicar en mi vida diaria. En lo que respecta a los documentos, siempre rompo las hojas en trozos muy pequeños antes de tirarlas a …",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-16-rompi-una-factura-en-112-trozos-y-gpt-6"
+        },
+        {
+          "title": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini",
+          "url": "https://www.xataka.com/robotica-e-ia/chatgpt-reserva-skydive-para-quienes-pagan-google-ofrece-gratis-su-alternativa-gemini",
+          "source": "Xataka",
+          "published_at": "2026-12-16T10:30:00Z",
+          "summary": "Si los laboratorios de IA ya competían entre sí lanzando nuevos modelos cada pocas semanas, también pelean por llevar idénticas herramientas a sus usuarios. ¿Programación? Hala, apps de código para todos . ¿Agentes? Hast…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-16-chatgpt-reserva-skydive-para-quienes-mas-pagan-google"
+        },
+        {
+          "title": "Hay ofertas de empleo con trampa y luego está la de viajar a Rusia para arreglar tuberías y acabar en una guerra",
+          "url": "https://www.xataka.com/robotica-e-ia/rusia-ha-encontrado-forma-conseguir-soldados-anunciar-puestos-soldado-ofrecer-trabajo-fontanero-sueldo-2-500-euros-mensuales",
+          "source": "Xataka",
+          "published_at": "2026-12-16T10:13:00Z",
+          "summary": "Una oferta de trabajo en Facebook, un sueldo difícil de rechazar y un billete de avión a Rusia. Una investigación conjunta de tres de las mayores compañías tecnológicas de Estados Unidos ha destapado una operación que ut…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-16-hay-ofertas-de-empleo-con-trampa-y-luego"
+        },
+        {
+          "title": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
+          "url": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
+          "source": "Xataka",
+          "published_at": "2026-12-15T21:02:00Z",
+          "summary": "Que una tecnología tenga éxito no significa necesariamente que cualquier dispositivo construido alrededor de ella vaya a tenerlo. Lo hemos visto con el Humane AI Pin , aquel dispositivo que proyectaba información sobre l…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-15-openai-todavia-no-ha-mostrado-su-primer-dispositivo"
         },
         {
           "title": "Nvidia cierra el grifo de chips de IA a China, incluso para aquellos que cumplen con las normas de exportación de EEUU",
@@ -729,84 +807,6 @@
           ],
           "category": "general",
           "id": "xataka-2026-12-15-parece-magia-pero-es-chatgpt-skydive-deja-controlar"
-        },
-        {
-          "title": "Skydive de OpenAI es la demo de IA más impresionante del año. También es una de las más caras de usar",
-          "url": "https://www.xataka.com/robotica-e-ia/skydive-openai-demo-ia-impresionante-ano-tambien-caras-usar",
-          "source": "Xataka",
-          "published_at": "2026-12-15T12:09:00Z",
-          "summary": "La presentación de Skydive , la nueva herramienta de OpenAI para controlar el ordenador mediante la voz, ha dado bastante de qué hablar. Es una de esas demostraciones que te dejan con la boca abierta, pues en el vídeo pr…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-15-skydive-de-openai-es-la-demo-de-ia"
-        },
-        {
-          "title": "El Mac sigue siendo de Apple. Quien decide qué haces con él, cada vez menos",
-          "url": "https://www.xataka.com/robotica-e-ia/mac-sigue-siendo-apple-quien-decide-que-haces-cada-vez",
-          "source": "Xataka",
-          "published_at": "2026-12-15T10:45:00Z",
-          "summary": "Ayer, lunes 14 de diciembre, ocurrieron tres cosas aparentemente no relacionadas: Apple amplió las capacidades de Siri AI en iOS 27.3 . Claude anunció que su app para iOS permite crear widgets personalizados a golpe de u…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-15-el-mac-sigue-siendo-de-apple-quien-decide"
-        },
-        {
-          "title": "Si te ha aparecido un peluche en WhatsApp, es Muse: qué hace este asistente de Meta y cómo desconectarlo",
-          "url": "https://www.xataka.com/robotica-e-ia/que-ese-monigote-que-acaba-aparecer-tu-whatsapp-que-puedes-hacer-agente-ia-muse",
-          "source": "Xataka",
-          "published_at": "2026-12-15T09:00:00Z",
-          "summary": "Meta está cambiando su aplicación más popular para incluir el agente de IA que liberó hace unos cuantos meses. Con la llegada de Muse a Europa , y después de que pudiéramos utilizarlo como app independiente, el siguiente…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-15-si-te-ha-aparecido-un-peluche-en-whatsapp"
-        },
-        {
-          "title": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
-          "url": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei",
-          "source": "Xataka",
-          "published_at": "2026-12-14T19:10:20Z",
-          "summary": "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-14-es-una-tecnologia-muy-poderosa-pero-puede-que"
-        },
-        {
-          "title": "China se está quedando con el vídeo con IA. Y ni el enfado de Hollywood lo ha podido frenar",
-          "url": "https://www.xataka.com/robotica-e-ia/china-se-esta-quedando-video-ia-enfado-hollywood-ha-podido-frenar",
-          "source": "Xataka",
-          "published_at": "2026-12-14T18:01:19Z",
-          "summary": "En Magnific, la antigua Freepik, 93 de cada 100 vídeos hechos con IA salen ya de un modelo asiático. Hace un año eran 87. Lo cuenta en su informe sobre Hollywood e IA , que compara los datos de octubre de 2026 con el mis…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-14-china-se-esta-quedando-con-el-video-con"
-        },
-        {
-          "title": "Si se cae WhatsApp no se cae tu Instinct: estas son todas las maneras en las que puedes seguir utilizando el agente",
-          "url": "https://www.xataka.com/robotica-e-ia/se-cae-whatsapp-no-se-cae-tu-instinct-estas-todas-maneras-que-puedes-seguir-utilizando-agente",
-          "source": "Xataka",
-          "published_at": "2026-12-14T13:01:23Z",
-          "summary": "Hoy hemos sufrido una caída de WhatsApp que aún sigue azotando algunos países y usuarios. Esto no solo afecta a los chats que tuvieras en el teléfono, también a las interacciones con tus agentes de IA , especialmente Ins…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-14-si-se-cae-whatsapp-no-se-cae-tu"
         }
       ]
     }
@@ -844,17 +844,30 @@
       "name": "OpenAI",
       "items": [
         {
-          "title": "The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
           "source": "OpenAI",
-          "published_at": "2026-12-15T18:00:00Z",
-          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "published_at": "2026-12-16T00:00:00Z",
+          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
           "why_it_matters": "",
           "tags": [
             "producto"
           ],
           "category": "lanzamientos",
-          "id": "openai-2026-12-15-the-judgement-bubble"
+          "id": "openai-2026-12-16-how-deutsche-telekom-turns-conversation-into-connection"
+        },
+        {
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "source": "OpenAI",
+          "published_at": "2026-12-16T00:00:00Z",
+          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-16-how-brex-is-testing-daybreak-to-speed-up"
         },
         {
           "title": "Dynamic Weird Machine Programming",
@@ -868,6 +881,19 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-15-dynamic-weird-machine-programming"
+        },
+        {
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "OpenAI",
+          "published_at": "2026-12-15T18:00:00Z",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-15-the-judgement-bubble"
         },
         {
           "title": "How Meesho lets AI clear low-risk pull requests",
@@ -961,19 +987,6 @@
           "id": "openai-2026-12-14-ollive-ai-keeps-agents-in-check-with-the"
         },
         {
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI",
-          "published_at": "2026-12-14T00:00:00Z",
-          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-14-at-coderabbit-a-designer-turns-ideas-into-software"
-        },
-        {
           "title": "How teams across MIXI build software with Codex",
           "url": "https://openai.com/business/customer-stories/mixi-codex",
           "source": "OpenAI",
@@ -985,6 +998,19 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-14-how-teams-across-mixi-build-software-with-codex"
+        },
+        {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "source": "OpenAI",
+          "published_at": "2026-12-14T00:00:00Z",
+          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-14-at-coderabbit-a-designer-turns-ideas-into-software"
         },
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -1063,45 +1089,6 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-10-reconstructing-molecular-structures-with-ai"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "source": "OpenAI",
-          "published_at": "2026-12-09T18:00:00Z",
-          "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-09-openai-and-moonshot-partner-to-introduce-earlier-interventions"
-        },
-        {
-          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "source": "OpenAI",
-          "published_at": "2026-12-09T16:00:00Z",
-          "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-09-how-mazda-and-openai-are-rethinking-automotive-design"
-        },
-        {
-          "title": "How much water and electricity does AI use?",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-          "source": "OpenAI",
-          "published_at": "2026-12-09T09:00:00Z",
-          "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-09-how-much-water-and-electricity-does-ai-use"
         }
       ]
     },
@@ -1109,6 +1096,19 @@
       "id": "anthropic",
       "name": "Anthropic",
       "items": [
+        {
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "source": "Anthropic",
+          "published_at": "2026-12-16T00:00:00Z",
+          "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "anthropic-2026-12-16-advancing-the-model-hardware-standard-with-arm"
+        },
         {
           "title": "Policy principles for embedding independent evaluators in frontier AI companies",
           "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
@@ -1134,19 +1134,6 @@
           ],
           "category": "lanzamientos",
           "id": "anthropic-2026-12-15-disrupting-the-use-of-claude-in-a-deceptive"
-        },
-        {
-          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "source": "Anthropic",
-          "published_at": "2026-12-10T00:00:00Z",
-          "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "anthropic-2026-12-10-updating-the-alignment-and-ai-r-d-risk"
         }
       ]
     },
@@ -1154,6 +1141,19 @@
       "id": "googleai",
       "name": "Google AI",
       "items": [
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "source": "Google AI",
+          "published_at": "2026-12-16T16:00:00Z",
+          "summary": "Gemini Titanium logo on a metallic blue background",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "googleai-2026-12-16-advancing-frontier-cyber-defense-with-gemini-titanium"
+        },
         {
           "title": "A more helpful creative agent in Google Flow",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -1257,32 +1257,6 @@
           ],
           "category": "lanzamientos",
           "id": "googleai-2026-12-10-our-work-with-the-farm-bureau-to-support"
-        },
-        {
-          "title": "Try your Google AI Ultra plan in eligible coding agents",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "source": "Google AI",
-          "published_at": "2026-12-09T22:30:00Z",
-          "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, a…",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "googleai-2026-12-09-try-your-google-ai-ultra-plan-in-eligible"
-        },
-        {
-          "title": "We’re co-designing an AI research assistant for policymakers.",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-          "source": "Google AI",
-          "published_at": "2026-12-09T17:00:00Z",
-          "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "googleai-2026-12-09-we-re-co-designing-an-ai-research-assistant-for"
         }
       ]
     },
@@ -1290,6 +1264,32 @@
       "id": "deepmind",
       "name": "DeepMind",
       "items": [
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "source": "DeepMind",
+          "published_at": "2026-12-16T20:03:38Z",
+          "summary": "Qué pasó: (resumen pendiente)",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "deepmind-2026-12-16-pushing-the-frontier-of-natural-conversations-with-gemini"
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "source": "DeepMind",
+          "published_at": "2026-12-16T16:00:35Z",
+          "summary": "Qué pasó: (resumen pendiente)",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "deepmind-2026-12-16-advancing-frontier-cyber-defense-with-gemini-titanium"
+        },
         {
           "title": "Lyria 4: Evolving music generation into co-production",
           "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
