@@ -1,78 +1,195 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T06:37:32.728624Z",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T06:33:55.404164Z",
   "title": "Resumen diario de IA",
   "top": [
     {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
-      "published_at": "2026-12-18T05:00:13Z",
-      "summary": "Qué pasó: (resumen pendiente)",
-      "why_it_matters": "",
-      "tags": [
-        "herramientas"
-      ],
-      "category": "herramientas",
-      "id": "huggingface-2026-12-18-arabic-asr-with-nvidia-nemotron-3-5-transcribe"
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
       "source": "The Verge",
-      "published_at": "2026-12-18T02:01:55Z",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e…",
+      "published_at": "2026-12-18T23:47:42Z",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-18-meta-s-massive-ai-data-center-is-putting"
+      "id": "theverge-2026-12-18-linux-app-support-fixes-one-of-the-googlebooks"
     },
     {
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "source": "The Verge",
-      "published_at": "2026-12-17T23:52:44Z",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has bee…",
+      "published_at": "2026-12-18T23:04:08Z",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive …",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-17-nyc-passes-delivery-protection-act-that-would-limit"
+      "id": "theverge-2026-12-18-chatgpt-s-skydive-voice-control-is-now-on"
     },
     {
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "source": "The Verge",
-      "published_at": "2026-12-17T23:05:35Z",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has…",
+      "published_at": "2026-12-18T22:37:33Z",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-17-dreame-drops-out-of-ces-2027-amid-signs"
+      "id": "theverge-2026-12-18-ftc-and-doj-say-that-reverse-acquihires-need"
     },
     {
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "source": "The Verge",
-      "published_at": "2026-12-17T23:04:20Z",
-      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part o…",
+      "title": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google un sustituto que apunta directamente a  Claude Opus 5.5",
+      "url": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
+      "source": "Xataka",
+      "published_at": "2026-12-18T21:28:00Z",
+      "summary": "Si hemos seguido de cerca la evolución de la inteligencia artificial en los últimos meses, seguramente nos habremos encontrado con un problema: resulta cada vez más difícil estar al día con los modelos que tenemos a nues…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-17-netflix-will-stream-the-world-cup-in-2030"
+      "id": "xataka-2026-12-18-gemini-4-hydrogen-apenas-tiene-un-mes-de"
+    },
+    {
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "source": "The Verge",
+      "published_at": "2026-12-18T19:01:12Z",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET…",
+      "why_it_matters": "",
+      "tags": [
+        "ia"
+      ],
+      "category": "general",
+      "id": "theverge-2026-12-18-vampire-survivors-new-time-waster-party-spinoff-is-free"
     }
   ],
   "sections": [
     {
       "name": "Lanzamientos",
       "items": [
+        {
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "source": "Google AI",
+          "published_at": "2026-12-18T16:00:00Z",
+          "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "googleai-2026-12-18-google-s-2026-year-in-review-research-breakthroughs"
+        },
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T11:30:00Z",
+          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-staying-in-the-loop-measuring-human-oversight-of"
+        },
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T08:00:00Z",
+          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-how-we-built-intelligent-ui-in-chatgpt"
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T08:00:00Z",
+          "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-introducing-gpt-live-1-2-with-full-duplex-video"
+        },
+        {
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-how-a-small-wealth-firm-puts-chatgpt-codex"
+        },
+        {
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "url": "https://openai.com/business/customer-stories/qodo",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-qodo-reviews-code-1-5x-as-fast-with"
+        },
+        {
+          "title": "Market beyond your means",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-market-beyond-your-means"
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-from-better-models-to-faster-inference-with-etched"
+        },
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Anthropic",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "anthropic-2026-12-18-expanding-our-safeguards-on-ai-research"
+        },
         {
           "title": "Global post-election report",
           "url": "https://openai.com/index/global-post-election-report",
@@ -243,19 +360,6 @@
           "id": "deepmind-2026-12-15-lyria-4-evolving-music-generation-into-co-production"
         },
         {
-          "title": "The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "source": "OpenAI",
-          "published_at": "2026-12-15T18:00:00Z",
-          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-15-the-judgement-bubble"
-        },
-        {
           "title": "Dynamic Weird Machine Programming",
           "url": "https://openai.com/index/dynamic-weird-machine-programming",
           "source": "OpenAI",
@@ -267,6 +371,19 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-15-dynamic-weird-machine-programming"
+        },
+        {
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "OpenAI",
+          "published_at": "2026-12-15T18:00:00Z",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-15-the-judgement-bubble"
         },
         {
           "title": "A more helpful creative agent in Google Flow",
@@ -410,102 +527,6 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-14-openai-and-norad-bring-more-holiday-magic-to"
-        },
-        {
-          "title": "Meet Skydive",
-          "url": "https://openai.com/index/meet-skydive",
-          "source": "OpenAI",
-          "published_at": "2026-12-14T18:00:00Z",
-          "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-14-meet-skydive"
-        },
-        {
-          "title": "Is insurance the answer?",
-          "url": "https://openai.com/index/is-insurance-the-answer",
-          "source": "OpenAI",
-          "published_at": "2026-12-14T18:00:00Z",
-          "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-14-is-insurance-the-answer"
-        },
-        {
-          "title": "Preserving human understanding in the age of superintelligence",
-          "url": "https://openai.com/index/preserving-human-understanding",
-          "source": "OpenAI",
-          "published_at": "2026-12-14T12:00:00Z",
-          "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-14-preserving-human-understanding-in-the-age-of-superintelligence"
-        },
-        {
-          "title": "How teams across MIXI build software with Codex",
-          "url": "https://openai.com/business/customer-stories/mixi-codex",
-          "source": "OpenAI",
-          "published_at": "2026-12-14T00:00:00Z",
-          "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-14-how-teams-across-mixi-build-software-with-codex"
-        },
-        {
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI",
-          "published_at": "2026-12-14T00:00:00Z",
-          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-14-at-coderabbit-a-designer-turns-ideas-into-software"
-        },
-        {
-          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-          "source": "OpenAI",
-          "published_at": "2026-12-14T00:00:00Z",
-          "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-14-ollive-ai-keeps-agents-in-check-with-the"
-        }
-      ]
-    },
-    {
-      "name": "Regulación",
-      "items": [
-        {
-          "title": "Cuatro fiscales demandan a OpenAI, Google y Meta porque sospechan que desarrollan modelos de IA inseguros capaces de coordinar ciberataques",
-          "url": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
-          "source": "Xataka",
-          "published_at": "2026-12-16T20:30:00Z",
-          "summary": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini , las compañías que están de…",
-          "why_it_matters": "",
-          "tags": [
-            "regulación"
-          ],
-          "category": "regulación",
-          "id": "xataka-2026-12-16-cuatro-fiscales-demandan-a-openai-google-y-meta"
         }
       ]
     },
@@ -524,25 +545,38 @@
           ],
           "category": "investigación",
           "id": "ieee-2026-12-17-could-hardwired-hardware-pause-frontier-ai-development"
-        },
-        {
-          "title": "The Solution to AI Slop Code May Be Formal Verification",
-          "url": "https://spectrum.ieee.org/formal-verification-code",
-          "source": "IEEE Spectrum",
-          "published_at": "2026-12-16T16:00:02Z",
-          "summary": "Step aside, vibe coding —software has entered its “ vericoding ” era. As generative AI tools produce code faster, software developers struggle to keep up with reviewing the deluge of AI-generated code . AI models are als…",
-          "why_it_matters": "",
-          "tags": [
-            "investigación"
-          ],
-          "category": "investigación",
-          "id": "ieee-2026-12-16-the-solution-to-ai-slop-code-may-be"
         }
       ]
     },
     {
       "name": "Herramientas",
       "items": [
+        {
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "Hugging Face",
+          "published_at": "2026-12-18T05:00:13Z",
+          "summary": "Qué pasó: (resumen pendiente)",
+          "why_it_matters": "",
+          "tags": [
+            "herramientas"
+          ],
+          "category": "herramientas",
+          "id": "huggingface-2026-12-18-arabic-asr-with-nvidia-nemotron-3-5-transcribe"
+        },
+        {
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "source": "Hugging Face",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "Qué pasó: (resumen pendiente)",
+          "why_it_matters": "",
+          "tags": [
+            "herramientas"
+          ],
+          "category": "herramientas",
+          "id": "huggingface-2026-12-18-the-finest-qwen4-harness-adapters-a-single-lora"
+        },
         {
           "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
           "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -568,45 +602,6 @@
           ],
           "category": "herramientas",
           "id": "huggingface-2026-12-17-granite-switch-4-1-2-augmenting-frontier-models"
-        },
-        {
-          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-          "source": "Hugging Face",
-          "published_at": "2026-12-17T00:00:00Z",
-          "summary": "Qué pasó: (resumen pendiente)",
-          "why_it_matters": "",
-          "tags": [
-            "herramientas"
-          ],
-          "category": "herramientas",
-          "id": "huggingface-2026-12-17-mapping-the-ai-evaluation-ecosystem-expertise-access-and"
-        },
-        {
-          "title": "SmolSwarm: learning to collaborate through self-distillation",
-          "url": "https://huggingface.co/blog/smolswarm",
-          "source": "Hugging Face",
-          "published_at": "2026-12-17T00:00:00Z",
-          "summary": "Qué pasó: (resumen pendiente)",
-          "why_it_matters": "",
-          "tags": [
-            "herramientas"
-          ],
-          "category": "herramientas",
-          "id": "huggingface-2026-12-17-smolswarm-learning-to-collaborate-through-self-distillation"
-        },
-        {
-          "title": "Hugging Face Memo Series",
-          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-          "source": "Hugging Face",
-          "published_at": "2026-12-16T12:20:44Z",
-          "summary": "Qué pasó: (resumen pendiente)",
-          "why_it_matters": "",
-          "tags": [
-            "herramientas"
-          ],
-          "category": "herramientas",
-          "id": "huggingface-2026-12-16-hugging-face-memo-series"
         }
       ]
     },
@@ -614,46 +609,189 @@
       "name": "General",
       "items": [
         {
-          "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-          "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+          "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+          "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
           "source": "The Verge",
-          "published_at": "2026-12-17T22:00:03Z",
-          "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebo…",
+          "published_at": "2026-12-18T15:21:38Z",
+          "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plu…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-17-googlebooks-are-getting-a-new-apps-lab-for"
+          "id": "theverge-2026-12-18-amazon-s-latest-streaming-sticks-are-over-50"
         },
         {
-          "title": "Congress found a guy they’re madder at than Jensen Huang",
-          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "title": "007 First Light is getting a sequel",
+          "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
           "source": "The Verge",
-          "published_at": "2026-12-17T21:56:23Z",
-          "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling o…",
+          "published_at": "2026-12-18T15:18:04Z",
+          "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-17-congress-found-a-guy-they-re-madder-at"
+          "id": "theverge-2026-12-18-007-first-light-is-getting-a-sequel"
         },
         {
-          "title": "I’ve tested many Switch 2 controllers, and these are the best",
-          "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+          "title": "The Snap Specs are a disaster",
+          "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
           "source": "The Verge",
-          "published_at": "2026-12-17T21:00:00Z",
-          "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireles…",
+          "published_at": "2026-12-18T14:39:32Z",
+          "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-17-i-ve-tested-many-switch-2-controllers-and"
+          "id": "theverge-2026-12-18-the-snap-specs-are-a-disaster"
         },
         {
-          "title": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
+          "title": "The first live-action Zelda movie footage is coming next week",
+          "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+          "source": "The Verge",
+          "published_at": "2026-12-18T14:21:39Z",
+          "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-18-the-first-live-action-zelda-movie-footage-is-coming"
+        },
+        {
+          "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+          "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+          "source": "The Verge",
+          "published_at": "2026-12-18T14:18:28Z",
+          "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A b…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-18-leaked-specs-reveal-a-better-processor-and-battery"
+        },
+        {
+          "title": "Silksong’s first expansion feels like a grand pirate adventure",
+          "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+          "source": "The Verge",
+          "published_at": "2026-12-18T14:00:00Z",
+          "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platf…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-18-silksong-s-first-expansion-feels-like-a-grand"
+        },
+        {
+          "title": "El agente de Gemini no ha llegado a España, pero hay un atajo para probarlo: te cuento cómo lo he activado",
+          "url": "https://www.xataka.com/robotica-e-ia/agente-gemini-no-ha-llegado-a-espana-hay-atajo-para-probarlo-te-cuento-como-he-activado",
+          "source": "Xataka",
+          "published_at": "2026-12-18T13:31:13Z",
+          "summary": "Faltaba Google por llegar a la gran fiesta de los agentes de IA, y eso que ya tenía varios en el camino. Con el más reciente Gemini Agent , Google ha querido ponerse a la altura de Muse, Instinct y Dots , los tres más po…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-18-el-agente-de-gemini-no-ha-llegado-a"
+        },
+        {
+          "title": "\"Inempleables\": un investigador de Anthropic alerta del riesgo para el mercado laboral que supone combinar IA y robótica",
+          "url": "https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo",
+          "source": "Xataka",
+          "published_at": "2026-12-18T13:07:00Z",
+          "summary": "El mensaje de una ingeniera de software en su perfil de X reflejaba el sentir de muchos empleados tecnológicos. En él reflexionaba sobre el que la IA pronto podría dejar obsoleto su trabajo como programadora. La ingenier…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-18-inempleables-un-investigador-de-anthropic-alerta-del-riesgo"
+        },
+        {
+          "title": "\"Cállate cuando hablo\": un streamer trata a la IA como a un empleado al borde del despido y se ha inventado el \"rage prompting\"",
+          "url": "https://www.xataka.com/robotica-e-ia/callate-cuando-hablo-streamer-trata-a-ia-como-a-empleado-al-borde-despido-se-ha-inventado-rage-prompting",
+          "source": "Xataka",
+          "published_at": "2026-12-18T11:19:09Z",
+          "summary": "Olvídate de pedirle las cosas a la IA de forma educada. Nada de porfavores. Nada de gracias. Sé un déspota, funciona. Lo está demostrando un concoido streamer llamado xQc (12,7 millones de seguidores en Twitch ), que des…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-18-callate-cuando-hablo-un-streamer-trata-a-la"
+        },
+        {
+          "title": "A día de hoy no se puede quitar el icono de Muse de WhatsApp. Y el truco que circula pone en riesgo tu cuenta",
+          "url": "https://www.xataka.com/robotica-e-ia/a-dia-hoy-no-se-puede-quitar-icono-muse-whatsapp-truco-que-circula-pone-riesgo-tu-cuenta",
+          "source": "Xataka",
+          "published_at": "2026-12-18T10:33:09Z",
+          "summary": "Está llegando a todos los usuarios y seguramente hayas notado su presencia: el peluche de WhatsApp , esa especie de monigote que aparece en tus conversaciones, es Muse, el nuevo agente de IA de Meta . Si quieres usarlo s…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-18-a-dia-de-hoy-no-se-puede-quitar"
+        },
+        {
+          "title": "Claude ya puede escribir por ti en casi cualquier app o web: basta con mantener pulsada una tecla y hablar",
+          "url": "https://www.xataka.com/robotica-e-ia/claude-puede-escribir-ti-casi-cualquier-app-web-basta-mantener-pulsada-tecla-hablar",
+          "source": "Xataka",
+          "published_at": "2026-12-18T10:18:00Z",
+          "summary": "Anthropic presentó este jueves ‘quick write’, una función para su app de escritorio que convierte la voz en texto dentro de casi cualquier otro programa o web que estés viendo en el momento. Todavía está en beta, pero ya…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-18-claude-ya-puede-escribir-por-ti-en-casi"
+        },
+        {
+          "title": "Washington quiere convertir la IA en un nuevo Proyecto Manhattan. Su primer gran obstáculo son las personas que la están creando",
+          "url": "https://www.xataka.com/robotica-e-ia/washington-quiere-convertir-ia-nuevo-proyecto-manhattan-su-primer-gran-obstaculo-personas-que-estan-creando",
+          "source": "Xataka",
+          "published_at": "2026-12-18T10:01:16Z",
+          "summary": "Entre octubre y noviembre de este año ocurrió algo inédito en los servidores de pruebas de San Francisco. Mientras evaluaban modelos que aún no han salido al mercado, equipos de Anthropic, OpenAI y Google dieron con ataj…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-18-washington-quiere-convertir-la-ia-en-un-nuevo"
+        },
+        {
+          "title": "Han elegido a la IA como el gran avance científico de 2026. El motivo es que en 48 días han puesto patas arriba las matemáticas",
+          "url": "https://www.xataka.com/investigacion/han-elegido-a-ia-como-gran-avance-cientifico-2026-motivo-que-48-dias-han-puesto-patas-arriba-matematicas",
+          "source": "Xataka",
+          "published_at": "2026-12-18T08:06:44Z",
+          "summary": "La inteligencia artificial está extendiéndose por todo lo que conocemos en nuestro entorno, y ha hecho especial hincapié en el mundo científico al permitirnos crear vacunas personalizadas para tratar el cáncer o incluso …",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-18-han-elegido-a-la-ia-como-el-gran"
+        },
+        {
+          "title": "El dueño de Parquesur tiene una idea: rastrear lo que llevas puesto con IA para subir su alquiler y sus ventas",
+          "url": "https://www.xataka.com/magnet/dueno-parquesur-tiene-idea-rastrear-que-llevas-puesto-ia-para-subir-su-alquiler-sus-ventas",
+          "source": "Xataka",
+          "published_at": "2026-12-18T07:01:00Z",
+          "summary": "Ir de compras ya deja desde hace años un rastro en el móvil, en la tarjeta de fidelidad y en el wifi gratuito (si te conectas). Ahora también dejará un patrón de colores y formas. Westfield Group, el nuevo nombre de Unib…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-18-el-dueno-de-parquesur-tiene-una-idea-rastrear"
+        },
+        {
+          "title": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta: los NemoChonks quieren hacer más con menos",
           "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
           "source": "Xataka",
           "published_at": "2026-12-17T20:32:00Z",
@@ -664,149 +802,6 @@
           ],
           "category": "general",
           "id": "xataka-2026-12-17-mistral-se-ha-aliado-con-nvidia-para-competir"
-        },
-        {
-          "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-          "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-          "source": "The Verge",
-          "published_at": "2026-12-17T20:15:00Z",
-          "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cord…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-17-hoto-s-electric-pixeldrive-screwdriver-is-matching-its"
-        },
-        {
-          "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-          "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-          "source": "The Verge",
-          "published_at": "2026-12-17T19:15:00Z",
-          "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-17-the-latest-macbook-air-is-now-as-cheap"
-        },
-        {
-          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-          "source": "The Verge",
-          "published_at": "2026-12-17T18:53:08Z",
-          "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information ma…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-17-people-are-going-viral-turning-gpt-6-3-astra"
-        },
-        {
-          "title": "Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado",
-          "url": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
-          "source": "Xataka",
-          "published_at": "2026-12-17T17:28:34Z",
-          "summary": "En los últimos años estamos viendo cómo el tratamiento contra el cáncer se está revolucionando con nuevas terapias completamente revolucionarias que ahora mismo se encuentran en investigación. Una de las últimas terapias…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-17-una-vacuna-de-arnm-disenada-con-ia-promete"
-        },
-        {
-          "title": "Poner guapo el móvil es tan fácil como pedírselo a Claude: así puede hacer cualquier widget en iPhone o Android",
-          "url": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
-          "source": "Xataka",
-          "published_at": "2026-12-17T12:30:00Z",
-          "summary": "Cada persona elige cómo deja la pantalla principal de su teléfono. Esta personalización, que no es igual de amplia en Android y iOS, tiene a los widgets como una de las herramientas más capaces: estos elementos visuales …",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-17-poner-guapo-el-movil-es-tan-facil-como"
-        },
-        {
-          "title": "“Nos pasábamos días procesando información”: dos de cada tres grupos de hackers entrevistados por NYT ya usan IA para atacar",
-          "url": "https://www.xataka.com/seguridad/nos-pasabamos-dias-procesando-informacion-dos-cada-tres-grupos-hackers-entrevistados-nyt-usan-ia-para-atacar",
-          "source": "Xataka",
-          "published_at": "2026-12-17T11:43:48Z",
-          "summary": "El año está a punto de acabar y, en lo referente a ciberataques a grandes empresas, lo cierto es que ha estado bastante movidita la cosa . En mitad de este caos, el New York Times ha entrevistado a representantes de 21 g…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-17-nos-pasabamos-dias-procesando-informacion-dos-de-cada"
-        },
-        {
-          "title": "He probado el Plaud One y me ha convencido por lo que menos presume: graba, transcribe y resume mejor que ningún asistente de voz",
-          "url": "https://www.xataka.com/analisis/plaud-one-analisis-prometia-simplemente-habla-que-mejor-hace-grabar",
-          "source": "Xataka",
-          "published_at": "2026-12-17T11:02:01Z",
-          "summary": "Plaud lleva un tiempo posicionándose de maravilla como una empresa orientada a un único fin: productos que graben conversaciones para convertirlas en texto útil. Plaud Note Pro y NotePin S (ambos los pude probar en su mo…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-17-he-probado-el-plaud-one-y-me-ha"
-        },
-        {
-          "title": "La UE advierte de más ciberataques con IA en Navidad: \"Los agentes de IA no se toman vacaciones\"",
-          "url": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
-          "source": "Xataka",
-          "published_at": "2026-12-17T06:39:38Z",
-          "summary": "El servicio interinstitucional de ciberseguridad de la Unión Europea, CERT-EU, ha dado la voz de alarma : los ciberataques dirigidos con inteligencia artificial van a aumentar las próximas semanas y el periodo navideño e…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-17-la-ue-advierte-de-mas-ciberataques-con-ia"
-        },
-        {
-          "title": "La NASA y los departamentos de Justicia y de Energía de EEUU, nuevas víctimas de ciberataques asistidos con IA",
-          "url": "https://www.xataka.com/seguridad/nasa-departamentos-justicia-energia-eeuu-nuevas-victimas-ciberataques-asistidos-ia",
-          "source": "Xataka",
-          "published_at": "2026-12-17T06:12:00Z",
-          "summary": "El edificio que ves sobre estas líneas corresponde al Departamento de Justicia de Estados Unidos, uno de los 80 organismos federales, estatales y locales víctimas de los últimos ciberataques asistidos por IA, según datos…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-17-la-nasa-y-los-departamentos-de-justicia-y"
-        },
-        {
-          "title": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
-          "url": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
-          "source": "Xataka",
-          "published_at": "2026-12-16T22:39:35Z",
-          "summary": "Una de las cosas más interesantes de la investigación científica es que resolver un problema no siempre es el final del camino. Comprender por qué funciona una solución puede abrir nuevas líneas de investigación y propor…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-16-comenzo-este-verano-cofundador-de-anthropic-dice-que"
-        },
-        {
-          "title": "Cada vez que tiro un documento lo rompo en cachitos para que nadie pueda recomponerlo. Pues resulta que la IA sí puede",
-          "url": "https://www.xataka.com/robotica-e-ia/rompi-factura-112-trozos-gpt-6-3-astra-ha-recuperado-mayoria-sus-datos-a-partir-siete-imagenes",
-          "source": "Xataka",
-          "published_at": "2026-12-16T13:15:00Z",
-          "summary": "No me considero una persona paranoica, aunque sí que tengo ciertas prácticas que procuro aplicar en mi vida diaria. En lo que respecta a los documentos, siempre rompo las hojas en trozos muy pequeños antes de tirarlas a …",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-16-cada-vez-que-tiro-un-documento-lo-rompo"
         }
       ]
     }
@@ -844,6 +839,97 @@
       "name": "OpenAI",
       "items": [
         {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T11:30:00Z",
+          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-staying-in-the-loop-measuring-human-oversight-of"
+        },
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T08:00:00Z",
+          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-how-we-built-intelligent-ui-in-chatgpt"
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T08:00:00Z",
+          "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-introducing-gpt-live-1-2-with-full-duplex-video"
+        },
+        {
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-how-a-small-wealth-firm-puts-chatgpt-codex"
+        },
+        {
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "url": "https://openai.com/business/customer-stories/qodo",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-qodo-reviews-code-1-5x-as-fast-with"
+        },
+        {
+          "title": "Market beyond your means",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-market-beyond-your-means"
+        },
+        {
+          "title": "From better models to faster inference with Etched",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "source": "OpenAI",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-18-from-better-models-to-faster-inference-with-etched"
+        },
+        {
           "title": "Global post-election report",
           "url": "https://openai.com/index/global-post-election-report",
           "source": "OpenAI",
@@ -896,19 +982,6 @@
           "id": "openai-2026-12-16-how-brex-is-testing-daybreak-to-speed-up"
         },
         {
-          "title": "The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "source": "OpenAI",
-          "published_at": "2026-12-15T18:00:00Z",
-          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-15-the-judgement-bubble"
-        },
-        {
           "title": "Dynamic Weird Machine Programming",
           "url": "https://openai.com/index/dynamic-weird-machine-programming",
           "source": "OpenAI",
@@ -920,6 +993,19 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-15-dynamic-weird-machine-programming"
+        },
+        {
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "OpenAI",
+          "published_at": "2026-12-15T18:00:00Z",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "openai-2026-12-15-the-judgement-bubble"
         },
         {
           "title": "How Meesho lets AI clear low-risk pull requests",
@@ -1013,19 +1099,6 @@
           "id": "openai-2026-12-14-how-teams-across-mixi-build-software-with-codex"
         },
         {
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI",
-          "published_at": "2026-12-14T00:00:00Z",
-          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-14-at-coderabbit-a-designer-turns-ideas-into-software"
-        },
-        {
           "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
           "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
           "source": "OpenAI",
@@ -1039,17 +1112,17 @@
           "id": "openai-2026-12-14-ollive-ai-keeps-agents-in-check-with-the"
         },
         {
-          "title": "Introducing GPT‑6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
           "source": "OpenAI",
-          "published_at": "2026-12-11T19:00:00Z",
-          "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "published_at": "2026-12-14T00:00:00Z",
+          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
           "why_it_matters": "",
           "tags": [
             "producto"
           ],
           "category": "lanzamientos",
-          "id": "openai-2026-12-11-introducing-gpt-6-3-astra"
+          "id": "openai-2026-12-14-at-coderabbit-a-designer-turns-ideas-into-software"
         }
       ]
     },
@@ -1057,6 +1130,19 @@
       "id": "anthropic",
       "name": "Anthropic",
       "items": [
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Anthropic",
+          "published_at": "2026-12-18T00:00:00Z",
+          "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "anthropic-2026-12-18-expanding-our-safeguards-on-ai-research"
+        },
         {
           "title": "Introducing Claude Conjectures",
           "url": "https://www.anthropic.com/conjectures",
@@ -1115,6 +1201,19 @@
       "id": "googleai",
       "name": "Google AI",
       "items": [
+        {
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "source": "Google AI",
+          "published_at": "2026-12-18T16:00:00Z",
+          "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "googleai-2026-12-18-google-s-2026-year-in-review-research-breakthroughs"
+        },
         {
           "title": "Introducing EmbeddingGemma for Biomedicine",
           "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -1289,19 +1388,6 @@
           ],
           "category": "lanzamientos",
           "id": "deepmind-2026-12-15-gemini-decision-2-a-frontier-decision-model"
-        },
-        {
-          "title": "Easing power grid congestion",
-          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-          "source": "DeepMind",
-          "published_at": "2026-12-11T14:59:34Z",
-          "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "deepmind-2026-12-11-easing-power-grid-congestion"
         }
       ]
     }
