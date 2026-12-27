@@ -1,8 +1,47 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T06:36:46.449213Z",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T06:36:29.363439Z",
   "title": "Resumen diario de IA",
   "top": [
+    {
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-26T15:00:02Z",
+      "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t…",
+      "why_it_matters": "",
+      "tags": [
+        "investigación"
+      ],
+      "category": "investigación",
+      "id": "ieee-2026-12-26-power-hungry-data-centers-welcome-analog-chips-in-2027"
+    },
+    {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "published_at": "2026-12-26T13:00:00Z",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have cri…",
+      "why_it_matters": "",
+      "tags": [
+        "ia"
+      ],
+      "category": "general",
+      "id": "theverge-2026-12-26-one-company-says-congress-just-gave-it-a"
+    },
+    {
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "source": "The Verge",
+      "published_at": "2026-12-26T12:00:00Z",
+      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, espec…",
+      "why_it_matters": "",
+      "tags": [
+        "ia"
+      ],
+      "category": "general",
+      "id": "theverge-2026-12-26-europe-finally-builds-world-class-evs----but-will"
+    },
     {
       "title": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
       "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
@@ -28,45 +67,6 @@
       ],
       "category": "general",
       "id": "theverge-2026-12-25-i-tried-adam-mosseri-s-300-negroni-and"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "published_at": "2026-12-25T12:00:00Z",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about…",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-25-jensen-huang-and-the-dark-side-of-the"
-    },
-    {
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "source": "The Verge",
-      "published_at": "2026-12-25T12:00:00Z",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live t…",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-25-volkswagen-is-the-canary-in-china-s-automotive"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge",
-      "published_at": "2026-12-24T18:00:00Z",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv…",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-24-rabbit-r1-gets-a-rebirth-with-os3-software"
     }
   ],
   "sections": [
@@ -274,82 +274,30 @@
       "name": "General",
       "items": [
         {
-          "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-          "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
           "source": "The Verge",
-          "published_at": "2026-12-24T15:30:00Z",
-          "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed op…",
+          "published_at": "2026-12-25T12:00:00Z",
+          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-24-aqara-s-feature-rich-smart-thermostat-is-25-percent"
+          "id": "theverge-2026-12-25-jensen-huang-and-the-dark-side-of-the"
         },
         {
-          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "title": "Volkswagen is the canary in China’s automotive coal mine",
+          "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
           "source": "The Verge",
-          "published_at": "2026-12-24T13:08:03Z",
-          "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that …",
+          "published_at": "2026-12-25T12:00:00Z",
+          "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live t…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-24-meta-employees-knew-ai-answers-might-drive-traffic"
-        },
-        {
-          "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-          "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-          "source": "The Verge",
-          "published_at": "2026-12-24T13:00:00Z",
-          "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-24-here-are-25-thoughtful-digital-gifts-you-can"
-        },
-        {
-          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-          "source": "The Verge",
-          "published_at": "2026-12-24T12:34:55Z",
-          "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-24-meta-ordered-to-stop-selling-smart-glasses-in"
-        },
-        {
-          "title": "The night sky is not your server farm",
-          "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-          "source": "The Verge",
-          "published_at": "2026-12-24T12:00:00Z",
-          "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is l…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-24-the-night-sky-is-not-your-server-farm"
-        },
-        {
-          "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-          "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-          "source": "The Verge",
-          "published_at": "2026-12-24T11:27:03Z",
-          "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The c…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-24-the-fcc-is-retroactively-banning-dji-white-label-products"
+          "id": "theverge-2026-12-25-volkswagen-is-the-canary-in-china-s-automotive"
         }
       ]
     }
