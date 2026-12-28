@@ -1,8 +1,47 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T06:36:29.363439Z",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:46:51.573678Z",
   "title": "Resumen diario de IA",
   "top": [
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "DeepMind",
+      "published_at": "2026-12-27T14:50:31Z",
+      "summary": "Qué pasó: (resumen pendiente)",
+      "why_it_matters": "",
+      "tags": [
+        "producto"
+      ],
+      "category": "lanzamientos",
+      "id": "deepmind-2026-12-27-dedicated-cryptanalysis-safeguards-for-gemini"
+    },
+    {
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "source": "The Verge",
+      "published_at": "2026-12-27T14:00:00Z",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with …",
+      "why_it_matters": "",
+      "tags": [
+        "ia"
+      ],
+      "category": "general",
+      "id": "theverge-2026-12-27-the-latest-yoto-mini-is-my-kid-s"
+    },
+    {
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source": "The Verge",
+      "published_at": "2026-12-27T12:00:00Z",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as th…",
+      "why_it_matters": "",
+      "tags": [
+        "ia"
+      ],
+      "category": "general",
+      "id": "theverge-2026-12-27-how-china-s-evs-became-an-existential-threat"
+    },
     {
       "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
       "url": "https://spectrum.ieee.org/analog-ai-chips",
@@ -28,45 +67,6 @@
       ],
       "category": "general",
       "id": "theverge-2026-12-26-one-company-says-congress-just-gave-it-a"
-    },
-    {
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "source": "The Verge",
-      "published_at": "2026-12-26T12:00:00Z",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, espec…",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-26-europe-finally-builds-world-class-evs----but-will"
-    },
-    {
-      "title": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
-      "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
-      "source": "Xataka",
-      "published_at": "2026-12-25T14:00:27Z",
-      "summary": "Acompañadme en esta triste historia. En marzo de 2021, un ransomware tumbó el SEPE . La Agencia Española de Protección de Datos investigó el caso y concluyó que el organismo \"no disponía de las medidas de seguridad razon…",
-      "why_it_matters": "",
-      "tags": [
-        "regulación"
-      ],
-      "category": "regulación",
-      "id": "xataka-2026-12-25-que-le-roben-tus-datos-a-una-empresa"
-    },
-    {
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "source": "The Verge",
-      "published_at": "2026-12-25T13:00:00Z",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been work…",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-25-i-tried-adam-mosseri-s-300-negroni-and"
     }
   ],
   "sections": [
@@ -176,97 +176,6 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-21-introducing-openai-voyager"
-        },
-        {
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "OpenAI",
-          "published_at": "2026-12-21T06:00:00Z",
-          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-21-gpt-ada-helps-physicists-make-progress-on-decades-old-problems"
-        },
-        {
-          "title": "The next generation of game development",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "source": "OpenAI",
-          "published_at": "2026-12-21T05:44:00Z",
-          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-21-the-next-generation-of-game-development"
-        },
-        {
-          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-          "source": "OpenAI",
-          "published_at": "2026-12-21T00:00:00Z",
-          "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-21-hebbia-gets-the-right-answer-in-40-fewer"
-        },
-        {
-          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "source": "OpenAI",
-          "published_at": "2026-12-21T00:00:00Z",
-          "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-21-introducing-gpt-6-2-cyber-and-cyber-critical-models-in"
-        },
-        {
-          "title": "Updating Claude’s constitution",
-          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-          "source": "Anthropic",
-          "published_at": "2026-12-21T00:00:00Z",
-          "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "anthropic-2026-12-21-updating-claude-s-constitution"
-        },
-        {
-          "title": "Piloting a speed limit on AI self-improvement",
-          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-          "source": "Anthropic",
-          "published_at": "2026-12-21T00:00:00Z",
-          "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "anthropic-2026-12-21-piloting-a-speed-limit-on-ai-self-improvement"
-        },
-        {
-          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-          "source": "Anthropic",
-          "published_at": "2026-12-21T00:00:00Z",
-          "summary": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday repo…",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "anthropic-2026-12-21-introducing-claude-opus-5-6-and-claude-sonnet"
         }
       ]
     },
@@ -274,30 +183,17 @@
       "name": "General",
       "items": [
         {
-          "title": "Jensen Huang and the dark side of the founder myth",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+          "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
           "source": "The Verge",
-          "published_at": "2026-12-25T12:00:00Z",
-          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about…",
+          "published_at": "2026-12-26T12:00:00Z",
+          "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, espec…",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-25-jensen-huang-and-the-dark-side-of-the"
-        },
-        {
-          "title": "Volkswagen is the canary in China’s automotive coal mine",
-          "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-          "source": "The Verge",
-          "published_at": "2026-12-25T12:00:00Z",
-          "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live t…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-25-volkswagen-is-the-canary-in-china-s-automotive"
+          "id": "theverge-2026-12-26-europe-finally-builds-world-class-evs----but-will"
         }
       ]
     }
@@ -411,58 +307,6 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-21-introducing-openai-voyager"
-        },
-        {
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "OpenAI",
-          "published_at": "2026-12-21T06:00:00Z",
-          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-21-gpt-ada-helps-physicists-make-progress-on-decades-old-problems"
-        },
-        {
-          "title": "The next generation of game development",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "source": "OpenAI",
-          "published_at": "2026-12-21T05:44:00Z",
-          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-21-the-next-generation-of-game-development"
-        },
-        {
-          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-          "source": "OpenAI",
-          "published_at": "2026-12-21T00:00:00Z",
-          "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-21-hebbia-gets-the-right-answer-in-40-fewer"
-        },
-        {
-          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "source": "OpenAI",
-          "published_at": "2026-12-21T00:00:00Z",
-          "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-21-introducing-gpt-6-2-cyber-and-cyber-critical-models-in"
         }
       ]
     },
@@ -482,32 +326,6 @@
           ],
           "category": "lanzamientos",
           "id": "anthropic-2026-12-21-updating-claude-s-constitution"
-        },
-        {
-          "title": "Piloting a speed limit on AI self-improvement",
-          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-          "source": "Anthropic",
-          "published_at": "2026-12-21T00:00:00Z",
-          "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "anthropic-2026-12-21-piloting-a-speed-limit-on-ai-self-improvement"
-        },
-        {
-          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-          "source": "Anthropic",
-          "published_at": "2026-12-21T00:00:00Z",
-          "summary": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday repo…",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "anthropic-2026-12-21-introducing-claude-opus-5-6-and-claude-sonnet"
         }
       ]
     },
@@ -534,6 +352,19 @@
       "id": "deepmind",
       "name": "DeepMind",
       "items": [
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source": "DeepMind",
+          "published_at": "2026-12-27T14:50:31Z",
+          "summary": "Qué pasó: (resumen pendiente)",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "deepmind-2026-12-27-dedicated-cryptanalysis-safeguards-for-gemini"
+        },
         {
           "title": "Bringing real-time security oversight to AI agents",
           "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
