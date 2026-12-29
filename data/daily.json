@@ -1,78 +1,91 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T06:46:51.573678Z",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T06:38:48.000127Z",
   "title": "Resumen diario de IA",
   "top": [
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "DeepMind",
-      "published_at": "2026-12-27T14:50:31Z",
-      "summary": "Qué pasó: (resumen pendiente)",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-28T17:16:06Z",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42…",
+      "why_it_matters": "",
+      "tags": [
+        "ia"
+      ],
+      "category": "general",
+      "id": "theverge-2026-12-28-the-apple-watch-series-12-is-back-to"
+    },
+    {
+      "title": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
+      "url": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+      "source": "Xataka",
+      "published_at": "2026-12-28T17:00:47Z",
+      "summary": "Satya Nadella, CEO de Microsoft, lleva unas semanas un tanto activo en redes y ha tenido tiempo para filosofar acerca de la IA. Hace tan solo unos días destacábamos sus palabras acerca de la proliferación de ciberataques…",
+      "why_it_matters": "",
+      "tags": [
+        "ia"
+      ],
+      "category": "general",
+      "id": "xataka-2026-12-28-satya-nadella-ceo-de-microsoft-sobre-la-ia"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "published_at": "2026-12-28T16:00:00Z",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
       "why_it_matters": "",
       "tags": [
         "producto"
       ],
       "category": "lanzamientos",
-      "id": "deepmind-2026-12-27-dedicated-cryptanalysis-safeguards-for-gemini"
+      "id": "googleai-2026-12-28-6-ways-to-stick-to-your-2027-resolutions"
     },
     {
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
       "source": "The Verge",
-      "published_at": "2026-12-27T14:00:00Z",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with …",
+      "published_at": "2026-12-28T15:46:39Z",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a Linke…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-27-the-latest-yoto-mini-is-my-kid-s"
+      "id": "theverge-2026-12-28-springer-nature-s-websites-have-been-offline-for"
     },
     {
-      "title": "How China’s EVs became an existential threat to the US",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "source": "The Verge",
-      "published_at": "2026-12-27T12:00:00Z",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as th…",
+      "title": "Ya puedes pedir un correo con tu nombre desde WhatsApp. Es para Muse y lo perderás si no lo reservas",
+      "url": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
+      "source": "Xataka",
+      "published_at": "2026-12-28T15:30:00Z",
+      "summary": "Los agentes de IA pueden comunicarse con otros servicios a través del correo electrónico, por eso es bueno que tengan su propia bandeja: no molestarán en la tuya y existe un menor riesgo de que envíen mails por error. Y …",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-27-how-china-s-evs-became-an-existential-threat"
-    },
-    {
-      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-      "url": "https://spectrum.ieee.org/analog-ai-chips",
-      "source": "IEEE Spectrum",
-      "published_at": "2026-12-26T15:00:02Z",
-      "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t…",
-      "why_it_matters": "",
-      "tags": [
-        "investigación"
-      ],
-      "category": "investigación",
-      "id": "ieee-2026-12-26-power-hungry-data-centers-welcome-analog-chips-in-2027"
-    },
-    {
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "source": "The Verge",
-      "published_at": "2026-12-26T13:00:00Z",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have cri…",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-26-one-company-says-congress-just-gave-it-a"
+      "id": "xataka-2026-12-28-ya-puedes-pedir-un-correo-con-tu-nombre"
     }
   ],
   "sections": [
     {
       "name": "Lanzamientos",
       "items": [
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source": "DeepMind",
+          "published_at": "2026-12-27T14:50:31Z",
+          "summary": "Qué pasó: (resumen pendiente)",
+          "why_it_matters": "",
+          "tags": [
+            "producto"
+          ],
+          "category": "lanzamientos",
+          "id": "deepmind-2026-12-27-dedicated-cryptanalysis-safeguards-for-gemini"
+        },
         {
           "title": "Animating worlds",
           "url": "https://openai.com/index/animating-worlds",
@@ -137,45 +150,24 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-22-an-update-on-openai-s-approach-to-safety"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Investigación",
+      "items": [
         {
-          "title": "Opening an OpenAI Office in Canada",
-          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-          "source": "OpenAI",
-          "published_at": "2026-12-22T00:00:00Z",
-          "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+          "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+          "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+          "source": "IEEE Spectrum",
+          "published_at": "2026-12-28T15:00:03Z",
+          "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming…",
           "why_it_matters": "",
           "tags": [
-            "producto"
+            "investigación"
           ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-22-opening-an-openai-office-in-canada"
-        },
-        {
-          "title": "70 of our most helpful tips and prompts of 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-          "source": "Google AI",
-          "published_at": "2026-12-21T16:00:00Z",
-          "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "googleai-2026-12-21-70-of-our-most-helpful-tips-and-prompts"
-        },
-        {
-          "title": "Introducing OpenAI Voyager",
-          "url": "https://openai.com/index/voyager",
-          "source": "OpenAI",
-          "published_at": "2026-12-21T14:00:00Z",
-          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-21-introducing-openai-voyager"
+          "category": "investigación",
+          "id": "ieee-2026-12-28-brain-like-computing-is-coming-to-consumers-in-2027"
         }
       ]
     },
@@ -183,17 +175,121 @@
       "name": "General",
       "items": [
         {
-          "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-          "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
           "source": "The Verge",
-          "published_at": "2026-12-26T12:00:00Z",
-          "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, espec…",
+          "published_at": "2026-12-28T15:13:10Z",
+          "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes …",
           "why_it_matters": "",
           "tags": [
             "ia"
           ],
           "category": "general",
-          "id": "theverge-2026-12-26-europe-finally-builds-world-class-evs----but-will"
+          "id": "theverge-2026-12-28-trump-refuses-to-sign-tougher-ai-export-control"
+        },
+        {
+          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+          "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+          "source": "The Verge",
+          "published_at": "2026-12-28T14:00:00Z",
+          "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photo…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-28-with-the-echo-show-16-amazon-finally-put"
+        },
+        {
+          "title": "I’m ready to hand my inbox over to AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "source": "The Verge",
+          "published_at": "2026-12-28T13:00:00Z",
+          "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chor…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-28-i-m-ready-to-hand-my-inbox-over"
+        },
+        {
+          "title": "The year AI broke our faith in the written world",
+          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "source": "The Verge",
+          "published_at": "2026-12-28T12:30:00Z",
+          "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-28-the-year-ai-broke-our-faith-in-the"
+        },
+        {
+          "title": "The Pixel Tag is almost the best Android tracker around",
+          "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "source": "The Verge",
+          "published_at": "2026-12-28T12:00:00Z",
+          "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took i…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-28-the-pixel-tag-is-almost-the-best-android"
+        },
+        {
+          "title": "The AI race to where?",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+          "source": "The Verge",
+          "published_at": "2026-12-28T12:00:00Z",
+          "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of …",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-28-the-ai-race-to-where"
+        },
+        {
+          "title": "Claude le cerró las cuentas y quiso saber por qué. Dentro de la app había un vigilante del que nadie avisó",
+          "url": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+          "source": "Xataka",
+          "published_at": "2026-12-28T09:30:00Z",
+          "summary": "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los inv…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-28-claude-le-cerro-las-cuentas-y-quiso-saber"
+        },
+        {
+          "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+          "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+          "source": "The Verge",
+          "published_at": "2026-12-27T14:00:00Z",
+          "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with …",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-27-the-latest-yoto-mini-is-my-kid-s"
+        },
+        {
+          "title": "How China’s EVs became an existential threat to the US",
+          "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+          "source": "The Verge",
+          "published_at": "2026-12-27T12:00:00Z",
+          "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as th…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-27-how-china-s-evs-became-an-existential-threat"
         }
       ]
     }
@@ -281,32 +377,6 @@
           ],
           "category": "lanzamientos",
           "id": "openai-2026-12-22-an-update-on-openai-s-approach-to-safety"
-        },
-        {
-          "title": "Opening an OpenAI Office in Canada",
-          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-          "source": "OpenAI",
-          "published_at": "2026-12-22T00:00:00Z",
-          "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-22-opening-an-openai-office-in-canada"
-        },
-        {
-          "title": "Introducing OpenAI Voyager",
-          "url": "https://openai.com/index/voyager",
-          "source": "OpenAI",
-          "published_at": "2026-12-21T14:00:00Z",
-          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-          "why_it_matters": "",
-          "tags": [
-            "producto"
-          ],
-          "category": "lanzamientos",
-          "id": "openai-2026-12-21-introducing-openai-voyager"
         }
       ]
     },
@@ -334,17 +404,17 @@
       "name": "Google AI",
       "items": [
         {
-          "title": "70 of our most helpful tips and prompts of 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
           "source": "Google AI",
-          "published_at": "2026-12-21T16:00:00Z",
-          "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+          "published_at": "2026-12-28T16:00:00Z",
+          "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
           "why_it_matters": "",
           "tags": [
             "producto"
           ],
           "category": "lanzamientos",
-          "id": "googleai-2026-12-21-70-of-our-most-helpful-tips-and-prompts"
+          "id": "googleai-2026-12-28-6-ways-to-stick-to-your-2027-resolutions"
         }
       ]
     },
