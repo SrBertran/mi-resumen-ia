@@ -1,72 +1,72 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T06:39:41.167785Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:38:43.472898Z",
   "title": "Resumen diario de IA",
   "top": [
     {
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
       "source": "The Verge",
-      "published_at": "2026-12-30T22:59:07Z",
-      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records ali…",
+      "published_at": "2026-12-31T19:24:54Z",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-th…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-30-the-epa-won-t-pull-the-plug-on"
+      "id": "theverge-2026-12-31-what-made-california-storms-bad-enough-to-postpone"
     },
     {
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "source": "The Verge",
-      "published_at": "2026-12-30T18:25:25Z",
-      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Poly…",
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "url": "https://spectrum.ieee.org/weird-times-in-tech",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-31T14:00:03Z",
+      "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and …",
       "why_it_matters": "",
       "tags": [
-        "ia"
+        "investigación"
       ],
-      "category": "general",
-      "id": "theverge-2026-12-30-trump-signs-ban-on-prediction-market-gambling-involving"
+      "category": "investigación",
+      "id": "ieee-2026-12-31-here-s-to-a-year-of-innovating-interestingly"
     },
     {
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "source": "The Verge",
-      "published_at": "2026-12-30T15:23:46Z",
-      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In …",
-      "why_it_matters": "",
-      "tags": [
-        "ia"
-      ],
-      "category": "general",
-      "id": "theverge-2026-12-30-snapchat-will-add-a-90-minute-time-limit-for"
-    },
-    {
-      "title": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
-      "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+      "title": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
+      "url": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
       "source": "Xataka",
-      "published_at": "2026-12-30T15:13:48Z",
-      "summary": "España ya compite de manera oficial por una de las grandes gigafactorías de inteligencia artificial de la Unión Europea. El consorcio que impulsa el proyecto entregó su propuesta el martes 29 de diciembre, justo a un día…",
+      "published_at": "2026-12-31T13:30:49Z",
+      "summary": "Así como Dario Amodei ya ha expresado que su mayor deseo y objetivo para la inteligencia artificial en 2027 es la seguridad, Mustafa Suleyman, el máximo responsable de Microsoft AI, ha publicado sus predicciones sobre la…",
       "why_it_matters": "",
       "tags": [
-        "ia"
+        "regulación"
       ],
-      "category": "general",
-      "id": "xataka-2026-12-30-espana-ya-compite-por-una-de-las-grandes"
+      "category": "regulación",
+      "id": "xataka-2026-12-31-mustafa-suleyman-ceo-de-microsoft-ia-tiene-15"
     },
     {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "title": "2026: a year in art on The Verge",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
       "source": "The Verge",
-      "published_at": "2026-12-30T14:28:47Z",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t…",
+      "published_at": "2026-12-31T13:00:00Z",
+      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a…",
       "why_it_matters": "",
       "tags": [
         "ia"
       ],
       "category": "general",
-      "id": "theverge-2026-12-30-google-s-gemini-ai-code-breach-is-being"
+      "id": "theverge-2026-12-31-2026-a-year-in-art-on-the-verge"
+    },
+    {
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "published_at": "2026-12-31T12:00:00Z",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three ne…",
+      "why_it_matters": "",
+      "tags": [
+        "ia"
+      ],
+      "category": "general",
+      "id": "theverge-2026-12-31-2026-s-biggest-power-play"
     }
   ],
   "sections": [
@@ -142,38 +142,116 @@
           ],
           "category": "investigación",
           "id": "ieee-2026-12-30-top-tech-2027"
-        },
-        {
-          "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
-          "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
-          "source": "IEEE Spectrum",
-          "published_at": "2026-12-29T23:09:36Z",
-          "summary": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, bu…",
-          "why_it_matters": "",
-          "tags": [
-            "investigación"
-          ],
-          "category": "investigación",
-          "id": "ieee-2026-12-29-ai-speeds-up-fab-investigations-but-engineers-still"
-        },
-        {
-          "title": "The Top 5 AI Stories of 2026",
-          "url": "https://spectrum.ieee.org/top-ai-news-2026",
-          "source": "IEEE Spectrum",
-          "published_at": "2026-12-29T14:00:03Z",
-          "summary": "The year’s most popular AI stories in IEEE Spectrum centered around two themes: How AI is changing the work of technical professionals, and just how scared of AI we should be. On the first count, readers were fascinated …",
-          "why_it_matters": "",
-          "tags": [
-            "investigación"
-          ],
-          "category": "investigación",
-          "id": "ieee-2026-12-29-the-top-5-ai-stories-of-2026"
         }
       ]
     },
     {
       "name": "General",
       "items": [
+        {
+          "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+          "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+          "source": "The Verge",
+          "published_at": "2026-12-31T12:00:00Z",
+          "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the M…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-31-mercedes-amg-gt-55-sounds-like-a-v8-shifts"
+        },
+        {
+          "title": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+          "url": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+          "source": "Xataka",
+          "published_at": "2026-12-31T08:29:00Z",
+          "summary": "El equipo de ingeniería de SpaceX usó de tapadillo los modelos de Anthropic para entrenar a Grok, según The New York Times . Esta práctica de usar a Claude como profesor se prolongó durante más de un año y en ese periodo…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-31-spacex-entreno-a-grok-con-respuestas-de-claude"
+        },
+        {
+          "title": "Ya es oficial: la NSA desvela qué cifrados de internet \"son los más vulnerables y deben mitigarse de inmediato",
+          "url": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
+          "source": "Xataka",
+          "published_at": "2026-12-31T06:49:00Z",
+          "summary": "La NSA ha vuelto a hablar sobre la migración a la criptografía poscuántica y ha insistido en pisar en acelerador. El comunicado, firmado tanto por la Agencia de Seguridad Nacional estadounidense como por la CISA, el NIST…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-31-ya-es-oficial-la-nsa-desvela-que-cifrados"
+        },
+        {
+          "title": "The EPA won’t pull the plug on its online archive just yet",
+          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+          "source": "The Verge",
+          "published_at": "2026-12-30T22:59:07Z",
+          "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records ali…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-30-the-epa-won-t-pull-the-plug-on"
+        },
+        {
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "source": "The Verge",
+          "published_at": "2026-12-30T18:25:25Z",
+          "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Poly…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-30-trump-signs-ban-on-prediction-market-gambling-involving"
+        },
+        {
+          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+          "source": "The Verge",
+          "published_at": "2026-12-30T15:23:46Z",
+          "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In …",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-30-snapchat-will-add-a-90-minute-time-limit-for"
+        },
+        {
+          "title": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
+          "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+          "source": "Xataka",
+          "published_at": "2026-12-30T15:13:48Z",
+          "summary": "España ya compite de manera oficial por una de las grandes gigafactorías de inteligencia artificial de la Unión Europea. El consorcio que impulsa el proyecto entregó su propuesta el martes 29 de diciembre, justo a un día…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "xataka-2026-12-30-espana-ya-compite-por-una-de-las-grandes"
+        },
+        {
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "source": "The Verge",
+          "published_at": "2026-12-30T14:28:47Z",
+          "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t…",
+          "why_it_matters": "",
+          "tags": [
+            "ia"
+          ],
+          "category": "general",
+          "id": "theverge-2026-12-30-google-s-gemini-ai-code-breach-is-being"
+        },
         {
           "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
           "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
@@ -201,19 +279,6 @@
           "id": "theverge-2026-12-30-nvidia-funded-an-explosion-of-ai-companies---"
         },
         {
-          "title": "The year AI hacked it all",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-          "source": "The Verge",
-          "published_at": "2026-12-30T12:00:00Z",
-          "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-30-the-year-ai-hacked-it-all"
-        },
-        {
           "title": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
           "url": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
           "source": "Xataka",
@@ -227,19 +292,6 @@
           "id": "xataka-2026-12-30-alexandr-wang-jefe-de-ia-de-meta-la"
         },
         {
-          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-          "source": "The Verge",
-          "published_at": "2026-12-30T11:00:48Z",
-          "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-30-google-pulls-yet-another-pixel-ai-feature-that"
-        },
-        {
           "title": "Alguien entró sin permiso en la DGT y hubo coches que se quedaron salir del concesionario. El rastro ha llevado hasta Barcelona",
           "url": "https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia",
           "source": "Xataka",
@@ -251,97 +303,6 @@
           ],
           "category": "general",
           "id": "xataka-2026-12-30-alguien-entro-sin-permiso-en-la-dgt-y"
-        },
-        {
-          "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-          "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-          "source": "The Verge",
-          "published_at": "2026-12-29T23:24:45Z",
-          "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (L…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-29-trump-s-strikes-on-cuba-put-key-energy"
-        },
-        {
-          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "The Verge",
-          "published_at": "2026-12-29T22:44:41Z",
-          "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, report…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "theverge-2026-12-29-meta-s-ai-chief-called-humans-stupid-and"
-        },
-        {
-          "title": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
-          "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
-          "source": "Xataka",
-          "published_at": "2026-12-29T16:13:21Z",
-          "summary": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon . La intrusión se produjo el 24 y el…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-29-google-ha-confirmado-el-robo-de-codigo-de"
-        },
-        {
-          "title": "Facebook me devolvió a mis amigos del instituto y acabé intentando usarla lo menos posible. Con Claude me está pasando lo mismo",
-          "url": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
-          "source": "Xataka",
-          "published_at": "2026-12-29T14:30:00Z",
-          "summary": "Hay empresas que se ganan una reputación en sus comienzos y, con el paso de los años, terminan despertando opiniones contrarias a las del inicio. Porque no cumplieron las expectativas, terminaron abandonando a los usuari…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-29-facebook-me-devolvio-a-mis-amigos-del-instituto"
-        },
-        {
-          "title": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
-          "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
-          "source": "Xataka",
-          "published_at": "2026-12-29T12:46:56Z",
-          "summary": "OpenAI ha añadido a Codex Cloud , su agente de programación en la nube, una vista previa interactiva de aplicaciones para iPhone y iPad. Esto quiere decir que ahora el usuario puede describir en ChatGPT la app que tiene …",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-29-chatgpt-ya-permite-crear-y-probar-apps-de"
-        },
-        {
-          "title": "Mientras miles de personas le hacían preguntas a Claude, Claude se las hacía a sus ordenadores. Ya sabemos para qué",
-          "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
-          "source": "Xataka",
-          "published_at": "2026-12-29T09:30:00Z",
-          "summary": "Qué es lo que puede hacer una herramienta como Claude en nuestro ordenador? Literalmente, casi cualquier cosa: desde configurar los ajustes de red a desarrollar una app para nuestro teléfono. Como tiene acceso a todo el …",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-29-mientras-miles-de-personas-le-hacian-preguntas-a"
-        },
-        {
-          "title": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
-          "url": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
-          "source": "Xataka",
-          "published_at": "2026-12-29T09:27:00Z",
-          "summary": "La Comunidad de Madrid ha presentado su Estrategia de Digitalización 2026-2028, un plan en el que pretende invertir un total de 877,8 millones de euros. En él se reúnen 54 medidas y 18 iniciativas, y sustituye al de 2023…",
-          "why_it_matters": "",
-          "tags": [
-            "ia"
-          ],
-          "category": "general",
-          "id": "xataka-2026-12-29-madrid-tiene-un-plan-de-878-millones-de"
         }
       ]
     }
